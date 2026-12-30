@@ -1,0 +1,3639 @@
+pc4,municipality,pc6_count,life_score,life_pct_nl
+1011,Amsterdam,303,80.3,56.2
+1012,Amsterdam,374,80.0,52.8
+1013,Amsterdam,348,80.6,59.6
+1014,Amsterdam,17,80.2,55.0
+1015,Amsterdam,355,82.3,79.6
+1016,Amsterdam,323,81.9,75.1
+1017,Amsterdam,372,82.4,80.7
+1018,Amsterdam,391,80.6,59.6
+1019,Amsterdam,306,77.8,32.3
+1021,Amsterdam,194,80.0,52.8
+1022,Amsterdam,76,80.1,53.9
+1023,Amsterdam,161,82.4,80.7
+1024,Amsterdam,257,80.9,63.2
+1025,Amsterdam,384,81.4,69.2
+1026,Amsterdam,16,77.8,32.3
+1027,Amsterdam,21,77.5,30.0
+1028,Amsterdam,19,75.0,14.5
+1031,Amsterdam,197,80.0,52.8
+1032,Amsterdam,193,80.7,60.8
+1033,Amsterdam,355,79.2,44.5
+1034,Amsterdam,304,80.5,58.5
+1035,Amsterdam,256,80.0,52.8
+1036,Amsterdam,29,77.4,29.3
+1043,Amsterdam,61,77.5,30.0
+1046,Amsterdam,29,75.8,18.8
+1051,Amsterdam,266,82.4,80.7
+1052,Amsterdam,291,82.8,84.7
+1053,Amsterdam,363,82.4,80.7
+1054,Amsterdam,363,83.0,86.6
+1055,Amsterdam,380,82.8,84.7
+1056,Amsterdam,333,83.1,87.5
+1057,Amsterdam,338,83.0,86.6
+1058,Amsterdam,285,83.6,91.3
+1059,Amsterdam,142,81.7,72.7
+1060,Amsterdam,124,77.2,27.9
+1061,Amsterdam,205,80.5,58.5
+1062,Amsterdam,171,81.0,64.4
+1063,Amsterdam,305,81.8,73.9
+1064,Amsterdam,355,81.9,75.1
+1065,Amsterdam,256,83.2,88.4
+1066,Amsterdam,315,80.5,58.5
+1067,Amsterdam,321,82.1,77.4
+1068,Amsterdam,332,80.8,62.0
+1069,Amsterdam,288,79.1,43.5
+1071,Amsterdam,386,82.6,82.8
+1072,Amsterdam,296,81.7,72.7
+1073,Amsterdam,281,82.4,80.7
+1074,Amsterdam,187,81.4,69.2
+1075,Amsterdam,281,82.8,84.7
+1076,Amsterdam,255,82.5,81.8
+1077,Amsterdam,384,83.0,86.6
+1078,Amsterdam,341,83.1,87.5
+1079,Amsterdam,369,82.9,85.7
+1081,Amsterdam,154,84.4,95.5
+1082,Amsterdam,308,83.2,88.4
+1083,Amsterdam,188,83.1,87.5
+1086,Amsterdam,43,77.0,26.5
+1087,Amsterdam,168,77.0,26.5
+1091,Amsterdam,339,81.1,65.6
+1092,Amsterdam,215,82.1,77.4
+1093,Amsterdam,234,81.5,70.4
+1094,Amsterdam,285,81.3,68.0
+1095,Amsterdam,246,81.8,73.9
+1096,Amsterdam,53,78.2,35.5
+1097,Amsterdam,378,82.3,79.6
+1098,Amsterdam,313,82.9,85.7
+1101,Amsterdam,43,79.0,42.6
+1102,Amsterdam,305,80.6,59.6
+1103,Amsterdam,229,81.7,72.7
+1104,Amsterdam,198,80.4,57.3
+1105,Amsterdam,14,79.6,48.5
+1106,Amsterdam,367,81.7,72.7
+1107,Amsterdam,271,81.2,66.8
+1108,Amsterdam,101,82.8,84.7
+1109,Amsterdam,40,78.4,37.1
+1111,Diemen,319,82.7,83.8
+1112,Diemen,249,82.1,77.4
+1113,Diemen,82,80.6,59.6
+1115,Ouder-Amstel,155,82.4,80.7
+1121,Landsmeer,287,80.6,59.6
+1127,Landsmeer,24,77.0,26.5
+1131,Edam-Volendam,333,75.5,17.1
+1132,Edam-Volendam,306,75.2,15.5
+1135,Edam-Volendam,233,78.6,38.9
+1141,Waterland,318,77.2,27.9
+1145,Waterland,11,74.3,11.1
+1151,Waterland,85,76.7,24.5
+1153,Waterland,11,73.2,6.9
+1156,Waterland,71,74.5,12.0
+1161,Haarlemmermeer,215,79.4,46.4
+1165,Haarlemmermeer,90,78.0,33.8
+1171,Haarlemmermeer,354,79.1,43.5
+1175,Haarlemmermeer,39,75.4,16.6
+1181,Amstelveen,390,81.7,72.7
+1182,Amstelveen,139,82.6,82.8
+1183,Amstelveen,275,81.5,70.4
+1184,Amstelveen,16,81.0,64.4
+1185,Amstelveen,332,80.3,56.2
+1186,Amstelveen,365,78.8,40.7
+1187,Amstelveen,291,76.7,24.5
+1188,Amstelveen,176,78.9,41.6
+1189,Amstelveen,12,75.4,16.6
+1191,Ouder-Amstel,238,80.7,60.8
+1211,Hilversum,261,83.3,89.1
+1212,Hilversum,94,82.8,84.7
+1213,Hilversum,220,84.6,96.3
+1214,Hilversum,186,84.4,95.5
+1215,Hilversum,244,83.9,93.1
+1216,Hilversum,248,81.0,64.4
+1217,Hilversum,272,84.6,96.3
+1218,Hilversum,107,83.3,89.1
+1221,Hilversum,188,82.8,84.7
+1222,Hilversum,278,84.7,96.6
+1223,Hilversum,256,83.9,93.1
+1231,Wijdemeren,216,79.6,48.5
+1241,Wijdemeren,181,82.2,78.5
+1243,Wijdemeren,46,80.2,55.0
+1244,Wijdemeren,43,79.0,42.6
+1251,Laren,363,84.0,93.7
+1261,Blaricum,365,80.9,63.2
+1262,Blaricum,22,76.9,25.8
+1271,Huizen,270,80.1,53.9
+1272,Huizen,207,81.5,70.4
+1273,Huizen,287,80.0,52.8
+1274,Huizen,209,78.2,35.5
+1275,Huizen,68,81.3,68.0
+1276,Huizen,198,79.3,45.5
+1277,Huizen,63,76.6,23.8
+1311,Almere,122,84.2,94.6
+1312,Almere,201,83.7,91.9
+1313,Almere,140,83.7,91.9
+1314,Almere,175,83.6,91.3
+1315,Almere,190,82.9,85.7
+1316,Almere,167,82.9,85.7
+1317,Almere,146,83.9,93.1
+1318,Almere,222,83.3,89.1
+1319,Almere,95,79.2,44.5
+1321,Almere,252,81.1,65.6
+1323,Almere,199,82.8,84.7
+1324,Almere,335,82.6,82.8
+1325,Almere,218,84.1,94.2
+1326,Almere,246,82.4,80.7
+1328,Almere,238,82.0,76.2
+1331,Almere,14,75.3,16.0
+1333,Almere,291,82.0,76.2
+1334,Almere,86,81.1,65.6
+1335,Almere,281,80.3,56.2
+1336,Almere,157,77.6,30.8
+1338,Almere,280,81.0,64.4
+1339,Almere,268,79.4,46.4
+1341,Almere,63,77.4,29.3
+1343,Almere,34,76.7,24.5
+1349,Almere,124,75.0,14.5
+1351,Almere,85,82.3,79.6
+1352,Almere,57,82.3,79.6
+1353,Almere,189,80.6,59.6
+1354,Almere,127,82.7,83.8
+1355,Almere,92,82.1,77.4
+1356,Almere,83,82.1,77.4
+1357,Almere,129,81.7,72.7
+1358,Almere,25,76.9,25.8
+1359,Almere,49,79.7,49.5
+1361,Almere,41,78.7,39.8
+1362,Almere,18,78.0,33.8
+1363,Almere,179,81.0,64.4
+1381,Amsterdam,157,82.8,84.7
+1382,Amsterdam,284,79.7,49.5
+1383,Amsterdam,132,83.1,87.5
+1384,Amsterdam,66,76.9,25.8
+1391,De Ronde Venen,251,81.8,73.9
+1393,Stichtse Vecht,42,76.9,25.8
+1394,Wijdemeren,154,77.1,27.2
+1396,De Ronde Venen,45,77.2,27.9
+1398,Gooise Meren,154,80.9,63.2
+1399,Gooise Meren,103,81.4,69.2
+1401,Gooise Meren,174,84.6,96.3
+1402,Gooise Meren,285,83.3,89.1
+1403,Gooise Meren,280,82.9,85.7
+1404,Gooise Meren,144,82.5,81.8
+1405,Gooise Meren,120,84.2,94.6
+1406,Gooise Meren,136,84.2,94.6
+1411,Gooise Meren,284,81.0,64.4
+1412,Gooise Meren,178,83.3,89.1
+1421,Uithoorn,160,76.1,20.6
+1422,Uithoorn,354,76.9,25.8
+1423,Uithoorn,153,75.8,18.8
+1424,Uithoorn,143,75.1,15.0
+1426,De Ronde Venen,21,72.7,5.4
+1427,De Ronde Venen,29,75.1,15.0
+1431,Aalsmeer,329,77.5,30.0
+1432,Aalsmeer,211,75.5,17.1
+1433,Aalsmeer,204,73.9,9.4
+1435,Haarlemmermeer,128,75.8,18.8
+1436,Haarlemmermeer,19,74.5,12.0
+1438,Haarlemmermeer,17,73.2,6.9
+1441,Purmerend,366,81.2,66.8
+1442,Purmerend,184,81.8,73.9
+1443,Purmerend,177,81.6,71.6
+1444,Purmerend,176,82.0,76.2
+1445,Purmerend,221,79.9,51.7
+1446,Purmerend,170,76.9,25.8
+1447,Purmerend,263,80.3,56.2
+1448,Purmerend,279,79.6,48.5
+1451,Landsmeer,10,78.6,38.9
+1452,Waterland,49,79.9,51.7
+1454,Waterland,18,75.6,17.7
+1456,Wormerland,45,78.4,37.1
+1461,Purmerend,101,81.7,72.7
+1462,Purmerend,173,79.0,42.6
+1463,Purmerend,19,72.9,5.9
+1464,Purmerend,21,73.1,6.6
+1471,Edam-Volendam,20,78.6,38.9
+1472,Edam-Volendam,21,77.1,27.2
+1473,Edam-Volendam,20,74.7,13.0
+1474,Edam-Volendam,111,77.6,30.8
+1475,Edam-Volendam,16,73.6,8.3
+1483,Alkmaar,126,76.9,25.8
+1484,Alkmaar,23,76.7,24.5
+1486,Alkmaar,20,73.3,7.2
+1501,Zaanstad,184,80.9,63.2
+1502,Zaanstad,217,80.9,63.2
+1503,Zaanstad,202,82.1,77.4
+1504,Zaanstad,154,81.9,75.1
+1505,Zaanstad,151,79.1,43.5
+1506,Zaanstad,365,80.7,60.8
+1507,Zaanstad,264,79.4,46.4
+1508,Zaanstad,124,80.4,57.3
+1509,Zaanstad,182,81.6,71.6
+1511,Oostzaan,220,80.1,53.9
+1521,Zaanstad,346,79.4,46.4
+1525,Zaanstad,23,74.4,11.5
+1531,Wormerland,301,79.3,45.5
+1534,Wormerland,18,75.9,19.4
+1536,Alkmaar,12,73.5,7.9
+1541,Zaanstad,319,80.5,58.5
+1544,Zaanstad,235,80.5,58.5
+1546,Wormerland,22,77.5,30.0
+1551,Zaanstad,143,78.4,37.1
+1561,Zaanstad,234,80.5,58.5
+1562,Zaanstad,225,80.6,59.6
+1566,Zaanstad,321,79.3,45.5
+1567,Zaanstad,145,78.7,39.8
+1601,Enkhuizen,239,82.1,77.4
+1602,Enkhuizen,264,78.0,33.8
+1606,Drechterland,100,77.4,29.3
+1607,Drechterland,44,76.3,21.9
+1608,Drechterland,38,75.5,17.1
+1611,Stede Broec,222,79.4,46.4
+1613,Stede Broec,196,78.2,35.5
+1614,Stede Broec,47,80.1,53.9
+1616,Drechterland,206,79.6,48.5
+1617,Drechterland,44,78.6,38.9
+1619,Medemblik,173,74.5,12.0
+1621,Hoorn,186,83.9,93.1
+1622,Hoorn,172,82.3,79.6
+1623,Hoorn,73,83.8,92.5
+1624,Hoorn,138,83.3,89.1
+1625,Hoorn,229,83.2,88.4
+1628,Hoorn,326,82.1,77.4
+1631,Koggenland,11,73.5,7.9
+1633,Koggenland,70,76.8,25.1
+1634,Koggenland,11,78.4,37.1
+1636,Alkmaar,36,75.1,15.0
+1641,Koggenland,27,76.1,20.6
+1643,Koggenland,12,76.6,23.8
+1645,Koggenland,81,77.5,30.0
+1647,Koggenland,65,80.4,57.3
+1648,Koggenland,85,77.7,31.5
+1652,Koggenland,12,76.2,21.3
+1654,Medemblik,22,74.9,14.0
+1655,Medemblik,23,74.5,12.0
+1657,Medemblik,54,75.0,14.5
+1661,Opmeer,10,72.0,3.6
+1671,Medemblik,227,76.5,23.1
+1674,Medemblik,50,74.8,13.5
+1676,Medemblik,25,73.7,8.6
+1678,Medemblik,20,74.4,11.5
+1679,Medemblik,63,75.2,15.5
+1681,Medemblik,22,72.6,5.1
+1684,Medemblik,15,75.2,15.5
+1687,Medemblik,126,80.2,55.0
+1688,Medemblik,52,78.8,40.7
+1689,Hoorn,325,82.4,80.7
+1691,Medemblik,15,74.9,14.0
+1693,Medemblik,180,76.9,25.8
+1695,Hoorn,117,83.4,89.9
+1696,Drechterland,37,79.6,48.5
+1697,Drechterland,20,78.9,41.6
+1701,Dijk en Waard,208,82.6,82.8
+1702,Dijk en Waard,198,82.1,77.4
+1703,Dijk en Waard,311,81.7,72.7
+1704,Dijk en Waard,195,78.0,33.8
+1705,Dijk en Waard,259,78.9,41.6
+1706,Dijk en Waard,54,79.7,49.5
+1711,Koggenland,40,77.2,27.9
+1713,Koggenland,150,79.9,51.7
+1715,Opmeer,99,78.3,36.3
+1716,Opmeer,59,78.3,36.3
+1718,Opmeer,91,78.7,39.8
+1719,Opmeer,14,71.9,3.4
+1721,Dijk en Waard,147,79.4,46.4
+1722,Dijk en Waard,167,80.0,52.8
+1723,Dijk en Waard,138,78.8,40.7
+1724,Dijk en Waard,89,77.0,26.5
+1731,Hollands Kroon,85,74.1,10.2
+1732,Hollands Kroon,25,72.4,4.5
+1733,Hollands Kroon,80,75.8,18.8
+1734,Hollands Kroon,14,74.2,10.6
+1735,Hollands Kroon,58,75.9,19.4
+1736,Hollands Kroon,12,75.1,15.0
+1738,Schagen,74,75.0,14.5
+1741,Schagen,327,79.0,42.6
+1742,Schagen,177,79.8,50.6
+1744,Schagen,59,75.9,19.4
+1746,Schagen,47,76.8,25.1
+1747,Schagen,88,75.3,16.0
+1749,Schagen,183,75.4,16.6
+1751,Schagen,66,76.9,25.8
+1752,Schagen,20,75.3,16.0
+1753,Schagen,17,74.7,13.0
+1754,Schagen,26,73.2,6.9
+1755,Schagen,53,75.6,17.7
+1756,Schagen,78,75.8,18.8
+1757,Schagen,24,71.7,3.0
+1759,Schagen,97,75.9,19.4
+1761,Hollands Kroon,220,74.6,12.5
+1764,Hollands Kroon,91,74.5,12.0
+1766,Hollands Kroon,62,71.6,2.8
+1767,Hollands Kroon,32,75.0,14.5
+1768,Hollands Kroon,28,76.5,23.1
+1771,Hollands Kroon,176,75.7,18.2
+1773,Hollands Kroon,15,72.4,4.5
+1774,Hollands Kroon,57,71.3,2.3
+1775,Hollands Kroon,116,74.4,11.5
+1777,Hollands Kroon,171,75.2,15.5
+1778,Hollands Kroon,33,71.2,2.1
+1779,Hollands Kroon,93,75.1,15.0
+1781,Den Helder,305,79.5,47.5
+1782,Den Helder,296,80.9,63.2
+1783,Den Helder,78,81.3,68.0
+1784,Den Helder,255,79.9,51.7
+1785,Den Helder,239,80.4,57.3
+1786,Den Helder,18,74.3,11.1
+1787,Den Helder,94,77.1,27.2
+1788,Den Helder,265,75.1,15.0
+1789,Den Helder,21,81.0,64.4
+1791,Texel,243,79.3,45.5
+1792,Texel,50,74.8,13.5
+1793,Texel,26,73.5,7.9
+1794,Texel,66,73.1,6.6
+1795,Texel,85,70.9,1.7
+1796,Texel,101,74.9,14.0
+1797,Texel,55,74.9,14.0
+1811,Alkmaar,193,82.7,83.8
+1812,Alkmaar,22,79.9,51.7
+1813,Alkmaar,207,82.0,76.2
+1814,Alkmaar,244,83.8,92.5
+1815,Alkmaar,205,85.0,97.5
+1816,Alkmaar,227,84.8,96.9
+1817,Alkmaar,120,84.3,95.1
+1821,Alkmaar,47,80.5,58.5
+1822,Alkmaar,82,81.2,66.8
+1823,Alkmaar,166,83.2,88.4
+1824,Alkmaar,179,83.8,92.5
+1825,Alkmaar,259,82.9,85.7
+1826,Alkmaar,158,83.4,89.9
+1827,Alkmaar,234,81.3,68.0
+1829,Alkmaar,111,84.2,94.6
+1831,Alkmaar,70,80.2,55.0
+1834,Dijk en Waard,149,82.5,81.8
+1841,Alkmaar,46,77.5,30.0
+1842,Alkmaar,18,77.2,27.9
+1843,Alkmaar,22,73.9,9.4
+1844,Alkmaar,10,74.0,9.8
+1846,Alkmaar,10,74.2,10.6
+1851,Heiloo,306,82.8,84.7
+1852,Heiloo,241,83.3,89.1
+1853,Heiloo,21,81.3,68.0
+1861,Bergen (NH.),208,82.9,85.7
+1862,Bergen (NH.),183,81.8,73.9
+1865,Bergen (NH.),29,77.7,31.5
+1871,Bergen (NH.),157,77.8,32.3
+1873,Bergen (NH.),41,76.0,20.0
+1901,Castricum,377,83.1,87.5
+1902,Castricum,241,82.8,84.7
+1906,Castricum,180,81.8,73.9
+1911,Uitgeest,303,80.5,58.5
+1921,Castricum,138,78.0,33.8
+1931,Bergen (NH.),147,77.4,29.3
+1934,Bergen (NH.),102,79.2,44.5
+1935,Bergen (NH.),73,79.8,50.6
+1941,Beverwijk,98,79.2,44.5
+1942,Beverwijk,58,83.3,89.1
+1943,Beverwijk,127,82.5,81.8
+1944,Beverwijk,188,81.2,66.8
+1945,Beverwijk,169,80.8,62.0
+1946,Beverwijk,97,80.1,53.9
+1947,Beverwijk,81,79.5,47.5
+1948,Beverwijk,63,79.3,45.5
+1949,Beverwijk,59,79.9,51.7
+1951,Velsen,169,80.6,59.6
+1961,Heemskerk,38,81.4,69.2
+1962,Heemskerk,189,81.2,66.8
+1963,Heemskerk,126,79.3,45.5
+1964,Heemskerk,186,80.5,58.5
+1965,Heemskerk,132,79.9,51.7
+1966,Heemskerk,124,80.5,58.5
+1967,Heemskerk,57,80.5,58.5
+1969,Heemskerk,36,77.2,27.9
+1971,Velsen,224,80.8,62.0
+1972,Velsen,215,80.4,57.3
+1973,Velsen,131,80.1,53.9
+1974,Velsen,137,79.2,44.5
+1975,Velsen,84,77.1,27.2
+1976,Velsen,80,74.2,10.6
+1981,Velsen,76,79.0,42.6
+1985,Velsen,93,82.6,82.8
+1991,Velsen,307,80.5,58.5
+1992,Velsen,81,79.6,48.5
+2011,Haarlem,395,83.0,86.6
+2012,Haarlem,342,84.0,93.7
+2013,Haarlem,209,82.7,83.8
+2014,Haarlem,201,83.1,87.5
+2015,Haarlem,145,85.0,97.5
+2019,Haarlem,14,82.3,79.6
+2021,Haarlem,200,82.3,79.6
+2022,Haarlem,188,80.1,53.9
+2023,Haarlem,283,83.1,87.5
+2024,Haarlem,239,82.2,78.5
+2025,Haarlem,214,82.9,85.7
+2026,Haarlem,131,82.9,85.7
+2031,Haarlem,106,77.7,31.5
+2032,Haarlem,210,81.5,70.4
+2033,Haarlem,297,81.8,73.9
+2034,Haarlem,279,81.6,71.6
+2035,Haarlem,195,81.3,68.0
+2036,Haarlem,201,81.9,75.1
+2037,Haarlem,216,81.2,66.8
+2041,Zandvoort,229,78.9,41.6
+2042,Zandvoort,251,81.1,65.6
+2051,Bloemendaal,125,84.3,95.1
+2061,Bloemendaal,231,85.2,98.0
+2063,Haarlem,24,79.7,49.5
+2064,Haarlemmermeer,84,79.1,43.5
+2071,Velsen,204,83.5,90.6
+2082,Velsen,106,84.7,96.6
+2101,Heemstede,244,84.3,95.1
+2102,Heemstede,150,82.9,85.7
+2103,Heemstede,105,83.0,86.6
+2104,Heemstede,106,80.3,56.2
+2105,Heemstede,107,81.8,73.9
+2106,Heemstede,83,84.0,93.7
+2111,Bloemendaal,164,83.7,91.9
+2114,Bloemendaal,68,79.6,48.5
+2116,Zandvoort,41,80.2,55.0
+2121,Bloemendaal,143,82.0,76.2
+2131,Haarlemmermeer,270,81.5,70.4
+2132,Haarlemmermeer,332,81.7,72.7
+2133,Haarlemmermeer,161,81.0,64.4
+2134,Haarlemmermeer,359,79.0,42.6
+2135,Haarlemmermeer,305,79.9,51.7
+2136,Haarlemmermeer,53,78.7,39.8
+2141,Haarlemmermeer,136,79.7,49.5
+2142,Haarlemmermeer,34,78.4,37.1
+2143,Haarlemmermeer,10,74.8,13.5
+2144,Haarlemmermeer,20,80.1,53.9
+2151,Haarlemmermeer,283,79.6,48.5
+2152,Haarlemmermeer,238,79.0,42.6
+2153,Haarlemmermeer,103,79.6,48.5
+2154,Haarlemmermeer,10,75.0,14.5
+2156,Haarlemmermeer,11,74.8,13.5
+2157,Haarlemmermeer,37,76.4,22.5
+2158,Haarlemmermeer,15,75.5,17.1
+2159,Kaag en Braassem,18,73.5,7.9
+2161,Lisse,332,79.0,42.6
+2162,Lisse,180,79.6,48.5
+2163,Lisse,68,79.1,43.5
+2165,Haarlemmermeer,75,78.1,34.6
+2171,Teylingen,284,81.4,69.2
+2172,Teylingen,150,81.1,65.6
+2181,Hillegom,255,79.8,50.6
+2182,Hillegom,319,80.3,56.2
+2191,Noordwijk,55,79.1,43.5
+2201,Noordwijk,350,79.5,47.5
+2202,Noordwijk,292,78.6,38.9
+2203,Noordwijk,131,79.5,47.5
+2204,Noordwijk,43,76.0,20.0
+2211,Noordwijk,380,78.0,33.8
+2212,Noordwijk,18,78.7,39.8
+2215,Teylingen,360,80.3,56.2
+2216,Teylingen,10,79.7,49.5
+2221,Katwijk,300,76.8,25.1
+2223,Katwijk,160,80.6,59.6
+2224,Katwijk,226,80.0,52.8
+2225,Katwijk,344,77.9,33.1
+2231,Katwijk,375,79.7,49.5
+2232,Katwijk,12,77.8,32.3
+2235,Katwijk,145,79.0,42.6
+2241,Wassenaar,259,84.1,94.2
+2242,Wassenaar,302,84.0,93.7
+2243,Wassenaar,117,80.6,59.6
+2244,Wassenaar,80,81.6,71.6
+2245,Wassenaar,59,81.2,66.8
+2251,Voorschoten,293,83.2,88.4
+2252,Voorschoten,168,83.8,92.5
+2253,Voorschoten,220,84.8,96.9
+2254,Voorschoten,19,82.4,80.7
+2261,Leidschendam-Voorburg,127,82.9,85.7
+2262,Leidschendam-Voorburg,111,82.5,81.8
+2263,Leidschendam-Voorburg,147,82.3,79.6
+2264,Leidschendam-Voorburg,213,83.4,89.9
+2265,Leidschendam-Voorburg,114,81.7,72.7
+2266,Leidschendam-Voorburg,160,79.8,50.6
+2267,Leidschendam-Voorburg,16,84.6,96.3
+2271,Leidschendam-Voorburg,186,85.3,98.2
+2272,Leidschendam-Voorburg,219,84.4,95.5
+2273,Leidschendam-Voorburg,278,84.7,96.6
+2274,Leidschendam-Voorburg,307,83.5,90.6
+2275,Leidschendam-Voorburg,120,84.4,95.5
+2281,Rijswijk,146,84.7,96.6
+2282,Rijswijk,320,84.9,97.2
+2283,Rijswijk,180,84.5,95.9
+2284,Rijswijk,165,82.4,80.7
+2285,Rijswijk,187,83.0,86.6
+2286,Rijswijk,278,83.2,88.4
+2287,Rijswijk,130,82.5,81.8
+2288,Rijswijk,98,81.0,64.4
+2289,Rijswijk,60,80.3,56.2
+2291,Westland,327,79.9,51.7
+2292,Westland,72,77.8,32.3
+2295,Westland,112,74.5,12.0
+2311,Leiden,315,84.1,94.2
+2312,Leiden,396,82.3,79.6
+2313,Leiden,307,84.1,94.2
+2314,Leiden,148,81.8,73.9
+2315,Leiden,274,81.2,66.8
+2316,Leiden,306,81.4,69.2
+2317,Leiden,341,82.1,77.4
+2318,Leiden,104,82.0,76.2
+2321,Leiden,304,82.1,77.4
+2323,Leiden,10,81.3,68.0
+2324,Leiden,248,84.1,94.2
+2331,Leiden,250,82.3,79.6
+2332,Leiden,234,83.1,87.5
+2333,Leiden,108,83.8,92.5
+2334,Leiden,92,83.9,93.1
+2341,Oegstgeest,279,84.4,95.5
+2342,Oegstgeest,77,82.0,76.2
+2343,Oegstgeest,343,82.6,82.8
+2351,Leiderdorp,152,81.1,65.6
+2352,Leiderdorp,216,80.4,57.3
+2353,Leiderdorp,292,81.5,70.4
+2355,Kaag en Braassem,53,76.0,20.0
+2361,Teylingen,210,82.3,79.6
+2362,Teylingen,10,75.7,18.2
+2371,Kaag en Braassem,271,73.7,8.6
+2374,Kaag en Braassem,31,77.1,27.2
+2375,Kaag en Braassem,56,76.9,25.8
+2376,Kaag en Braassem,27,72.9,5.9
+2377,Kaag en Braassem,113,73.9,9.4
+2381,Zoeterwoude,195,81.3,68.0
+2382,Zoeterwoude,99,79.2,44.5
+2391,Alphen aan den Rijn,194,77.8,32.3
+2394,Alphen aan den Rijn,175,79.5,47.5
+2396,Alphen aan den Rijn,137,79.4,46.4
+2401,Alphen aan den Rijn,195,80.5,58.5
+2402,Alphen aan den Rijn,309,80.2,55.0
+2403,Alphen aan den Rijn,223,80.0,52.8
+2404,Alphen aan den Rijn,158,80.0,52.8
+2405,Alphen aan den Rijn,184,80.1,53.9
+2406,Alphen aan den Rijn,221,81.3,68.0
+2407,Alphen aan den Rijn,20,76.8,25.1
+2408,Alphen aan den Rijn,276,80.5,58.5
+2411,Bodegraven-Reeuwijk,367,82.7,83.8
+2412,Bodegraven-Reeuwijk,25,80.0,52.8
+2415,Bodegraven-Reeuwijk,46,79.7,49.5
+2421,Nieuwkoop,223,76.6,23.8
+2431,Nieuwkoop,42,75.8,18.8
+2435,Nieuwkoop,70,73.8,9.0
+2441,Nieuwkoop,99,75.6,17.7
+2445,Alphen aan den Rijn,36,76.5,23.1
+2451,Kaag en Braassem,132,77.3,28.6
+2461,Nieuwkoop,239,75.5,17.1
+2465,Kaag en Braassem,34,73.4,7.5
+2471,Alphen aan den Rijn,44,79.0,42.6
+2481,Kaag en Braassem,100,78.4,37.1
+2491,'s-Gravenhage,13,82.1,77.4
+2492,'s-Gravenhage,198,80.7,60.8
+2493,'s-Gravenhage,113,80.3,56.2
+2495,'s-Gravenhage,22,83.4,89.9
+2496,'s-Gravenhage,202,81.0,64.4
+2497,'s-Gravenhage,156,79.8,50.6
+2498,'s-Gravenhage,93,79.6,48.5
+2511,'s-Gravenhage,143,81.7,72.7
+2512,'s-Gravenhage,288,82.0,76.2
+2513,'s-Gravenhage,201,81.6,71.6
+2514,'s-Gravenhage,153,83.7,91.9
+2515,'s-Gravenhage,252,81.9,75.1
+2516,'s-Gravenhage,227,81.1,65.6
+2517,'s-Gravenhage,263,82.1,77.4
+2518,'s-Gravenhage,272,81.7,72.7
+2521,'s-Gravenhage,177,79.9,51.7
+2522,'s-Gravenhage,344,82.8,84.7
+2523,'s-Gravenhage,140,82.9,85.7
+2524,'s-Gravenhage,178,84.1,94.2
+2525,'s-Gravenhage,285,81.7,72.7
+2526,'s-Gravenhage,269,82.2,78.5
+2531,'s-Gravenhage,207,82.7,83.8
+2532,'s-Gravenhage,146,82.4,80.7
+2533,'s-Gravenhage,215,83.2,88.4
+2541,'s-Gravenhage,189,82.2,78.5
+2542,'s-Gravenhage,203,80.3,56.2
+2543,'s-Gravenhage,151,81.6,71.6
+2544,'s-Gravenhage,282,80.2,55.0
+2545,'s-Gravenhage,254,82.1,77.4
+2546,'s-Gravenhage,153,81.9,75.1
+2547,'s-Gravenhage,204,81.4,69.2
+2548,'s-Gravenhage,267,79.2,44.5
+2551,'s-Gravenhage,312,81.2,66.8
+2552,'s-Gravenhage,373,81.5,70.4
+2553,'s-Gravenhage,295,79.3,45.5
+2554,'s-Gravenhage,83,81.2,66.8
+2555,'s-Gravenhage,334,82.6,82.8
+2561,'s-Gravenhage,140,81.3,68.0
+2562,'s-Gravenhage,275,81.2,66.8
+2563,'s-Gravenhage,281,81.2,66.8
+2564,'s-Gravenhage,267,83.1,87.5
+2565,'s-Gravenhage,379,82.1,77.4
+2566,'s-Gravenhage,305,83.0,86.6
+2571,'s-Gravenhage,211,81.3,68.0
+2572,'s-Gravenhage,195,82.1,77.4
+2573,'s-Gravenhage,291,81.5,70.4
+2574,'s-Gravenhage,227,81.1,65.6
+2581,'s-Gravenhage,104,80.1,53.9
+2582,'s-Gravenhage,291,81.6,71.6
+2583,'s-Gravenhage,294,79.6,48.5
+2584,'s-Gravenhage,211,80.3,56.2
+2585,'s-Gravenhage,233,85.0,97.5
+2586,'s-Gravenhage,249,78.6,38.9
+2587,'s-Gravenhage,221,82.7,83.8
+2591,'s-Gravenhage,192,84.2,94.6
+2592,'s-Gravenhage,207,85.4,98.4
+2593,'s-Gravenhage,249,85.5,98.5
+2594,'s-Gravenhage,64,84.6,96.3
+2595,'s-Gravenhage,194,82.4,80.7
+2596,'s-Gravenhage,218,85.3,98.2
+2597,'s-Gravenhage,273,84.5,95.9
+2611,Delft,353,84.2,94.6
+2612,Delft,260,83.9,93.1
+2613,Delft,347,84.2,94.6
+2614,Delft,254,83.2,88.4
+2622,Delft,184,82.9,85.7
+2623,Delft,190,83.9,93.1
+2624,Delft,353,81.5,70.4
+2625,Delft,341,83.0,86.6
+2627,Delft,30,79.0,42.6
+2628,Delft,301,81.4,69.2
+2629,Delft,11,77.7,31.5
+2631,Pijnacker-Nootdorp,313,81.0,64.4
+2632,Pijnacker-Nootdorp,76,81.4,69.2
+2635,Midden-Delfland,171,81.7,72.7
+2636,Midden-Delfland,133,80.3,56.2
+2641,Pijnacker-Nootdorp,390,80.1,53.9
+2642,Pijnacker-Nootdorp,132,79.1,43.5
+2643,Pijnacker-Nootdorp,87,78.6,38.9
+2645,Pijnacker-Nootdorp,157,79.8,50.6
+2651,Lansingerland,372,77.8,32.3
+2652,Lansingerland,212,78.3,36.3
+2661,Lansingerland,301,77.5,30.0
+2662,Lansingerland,113,78.5,38.0
+2665,Lansingerland,285,76.7,24.5
+2671,Westland,387,77.3,28.6
+2672,Westland,108,76.4,22.5
+2673,Westland,55,74.9,14.0
+2675,Westland,200,75.2,15.5
+2676,Westland,121,73.8,9.0
+2678,Westland,313,74.7,13.0
+2681,Westland,347,76.3,21.9
+2684,Westland,28,76.5,23.1
+2685,Westland,205,74.5,12.0
+2691,Westland,387,75.2,15.5
+2692,Westland,83,75.3,16.0
+2693,Westland,40,74.5,12.0
+2694,Westland,54,76.0,20.0
+2711,Zoetermeer,152,82.0,76.2
+2712,Zoetermeer,221,82.7,83.8
+2713,Zoetermeer,164,84.1,94.2
+2715,Zoetermeer,147,81.6,71.6
+2716,Zoetermeer,239,80.5,58.5
+2717,Zoetermeer,211,81.4,69.2
+2718,Zoetermeer,211,80.7,60.8
+2719,Zoetermeer,213,82.5,81.8
+2721,Zoetermeer,168,78.2,35.5
+2722,Zoetermeer,150,81.9,75.1
+2723,Zoetermeer,116,81.3,68.0
+2724,Zoetermeer,204,81.3,68.0
+2725,Zoetermeer,154,82.5,81.8
+2726,Zoetermeer,173,82.7,83.8
+2727,Zoetermeer,132,81.1,65.6
+2728,Zoetermeer,177,79.9,51.7
+2729,Zoetermeer,222,79.4,46.4
+2731,Alphen aan den Rijn,111,79.4,46.4
+2741,Waddinxveen,300,80.3,56.2
+2742,Waddinxveen,285,80.8,62.0
+2743,Waddinxveen,131,81.2,66.8
+2751,Zuidplas,128,75.5,17.1
+2752,Zuidplas,10,73.9,9.4
+2761,Zuidplas,241,77.2,27.9
+2771,Alphen aan den Rijn,388,78.8,40.7
+2801,Gouda,295,82.7,83.8
+2802,Gouda,265,81.4,69.2
+2803,Gouda,272,83.5,90.6
+2804,Gouda,323,83.4,89.9
+2805,Gouda,253,83.1,87.5
+2806,Gouda,268,83.4,89.9
+2807,Gouda,235,83.1,87.5
+2808,Gouda,14,82.4,80.7
+2809,Gouda,57,80.2,55.0
+2811,Bodegraven-Reeuwijk,309,78.6,38.9
+2821,Krimpenerwaard,141,80.4,57.3
+2825,Krimpenerwaard,38,73.8,9.0
+2831,Krimpenerwaard,65,81.7,72.7
+2841,Zuidplas,208,80.3,56.2
+2851,Krimpenerwaard,123,81.9,75.1
+2855,Krimpenerwaard,19,75.0,14.5
+2861,Krimpenerwaard,207,74.2,10.6
+2865,Krimpenerwaard,47,71.3,2.3
+2871,Krimpenerwaard,359,76.6,23.8
+2872,Krimpenerwaard,32,73.9,9.4
+2901,Capelle aan den IJssel,117,77.8,32.3
+2902,Capelle aan den IJssel,155,78.1,34.6
+2903,Capelle aan den IJssel,163,77.8,32.3
+2904,Capelle aan den IJssel,145,79.3,45.5
+2905,Capelle aan den IJssel,153,80.8,62.0
+2906,Capelle aan den IJssel,120,80.7,60.8
+2907,Capelle aan den IJssel,180,79.8,50.6
+2908,Capelle aan den IJssel,41,78.9,41.6
+2909,Capelle aan den IJssel,32,77.4,29.3
+2911,Zuidplas,110,79.8,50.6
+2912,Zuidplas,131,81.4,69.2
+2913,Zuidplas,17,77.4,29.3
+2914,Zuidplas,148,80.3,56.2
+2921,Krimpen aan den IJssel,67,74.7,13.0
+2922,Krimpen aan den IJssel,144,77.7,31.5
+2923,Krimpen aan den IJssel,123,78.0,33.8
+2924,Krimpen aan den IJssel,82,77.6,30.8
+2925,Krimpen aan den IJssel,121,77.5,30.0
+2926,Krimpen aan den IJssel,43,78.2,35.5
+2931,Krimpenerwaard,147,78.4,37.1
+2935,Krimpenerwaard,129,77.6,30.8
+2941,Krimpenerwaard,164,76.1,20.6
+2951,Alblasserdam,185,77.7,31.5
+2952,Alblasserdam,24,76.9,25.8
+2953,Alblasserdam,111,77.1,27.2
+2954,Alblasserdam,36,78.5,38.0
+2957,Molenlanden,161,75.0,14.5
+2959,Molenlanden,58,75.1,15.0
+2961,Molenlanden,18,75.1,15.0
+2964,Molenlanden,100,73.2,6.9
+2965,Molenlanden,37,74.7,13.0
+2967,Molenlanden,42,73.9,9.4
+2969,Molenlanden,48,77.7,31.5
+2971,Molenlanden,58,76.9,25.8
+2973,Molenlanden,23,75.3,16.0
+2974,Molenlanden,28,74.5,12.0
+2975,Molenlanden,24,72.8,5.6
+2977,Molenlanden,20,72.9,5.9
+2981,Ridderkerk,85,78.5,38.0
+2982,Ridderkerk,143,79.5,47.5
+2983,Ridderkerk,182,78.7,39.8
+2984,Ridderkerk,86,76.2,21.3
+2985,Ridderkerk,99,78.4,37.1
+2986,Ridderkerk,110,78.0,33.8
+2987,Ridderkerk,148,79.6,48.5
+2988,Ridderkerk,70,77.6,30.8
+2989,Ridderkerk,18,79.1,43.5
+2991,Barendrecht,239,80.6,59.6
+2992,Barendrecht,240,80.4,57.3
+2993,Barendrecht,179,76.8,25.1
+2994,Barendrecht,101,75.8,18.8
+2995,Zwijndrecht,86,78.2,35.5
+3011,Rotterdam,318,81.2,66.8
+3012,Rotterdam,173,81.9,75.1
+3013,Rotterdam,28,80.1,53.9
+3014,Rotterdam,239,81.7,72.7
+3015,Rotterdam,73,82.2,78.5
+3016,Rotterdam,57,81.9,75.1
+3021,Rotterdam,317,82.7,83.8
+3022,Rotterdam,230,82.2,78.5
+3023,Rotterdam,202,81.4,69.2
+3024,Rotterdam,161,79.3,45.5
+3025,Rotterdam,165,80.3,56.2
+3026,Rotterdam,158,80.6,59.6
+3027,Rotterdam,183,81.0,64.4
+3028,Rotterdam,205,81.6,71.6
+3029,Rotterdam,62,76.7,24.5
+3031,Rotterdam,144,83.4,89.9
+3032,Rotterdam,127,83.1,87.5
+3033,Rotterdam,135,81.7,72.7
+3034,Rotterdam,205,83.2,88.4
+3035,Rotterdam,215,82.8,84.7
+3036,Rotterdam,219,83.5,90.6
+3037,Rotterdam,193,82.6,82.8
+3038,Rotterdam,227,82.5,81.8
+3039,Rotterdam,267,83.8,92.5
+3042,Rotterdam,218,81.9,75.1
+3043,Rotterdam,212,81.3,68.0
+3044,Rotterdam,63,76.1,20.6
+3045,Rotterdam,94,80.7,60.8
+3046,Rotterdam,12,76.9,25.8
+3051,Rotterdam,247,83.2,88.4
+3052,Rotterdam,152,83.0,86.6
+3053,Rotterdam,285,82.4,80.7
+3054,Rotterdam,199,82.2,78.5
+3055,Rotterdam,243,81.7,72.7
+3056,Rotterdam,62,79.6,48.5
+3059,Rotterdam,127,77.7,31.5
+3061,Rotterdam,311,83.1,87.5
+3062,Rotterdam,251,84.0,93.7
+3063,Rotterdam,148,80.8,62.0
+3064,Rotterdam,32,78.5,38.0
+3065,Rotterdam,112,78.7,39.8
+3066,Rotterdam,175,80.9,63.2
+3067,Rotterdam,361,80.8,62.0
+3068,Rotterdam,353,79.4,46.4
+3069,Rotterdam,310,80.2,55.0
+3071,Rotterdam,255,79.5,47.5
+3072,Rotterdam,271,80.4,57.3
+3073,Rotterdam,282,80.4,57.3
+3074,Rotterdam,255,80.1,53.9
+3075,Rotterdam,319,81.5,70.4
+3076,Rotterdam,300,81.5,70.4
+3077,Rotterdam,282,78.3,36.3
+3078,Rotterdam,259,82.2,78.5
+3079,Rotterdam,312,82.5,81.8
+3081,Rotterdam,278,79.8,50.6
+3082,Rotterdam,288,80.5,58.5
+3083,Rotterdam,351,80.4,57.3
+3084,Rotterdam,80,79.3,45.5
+3085,Rotterdam,284,80.9,63.2
+3086,Rotterdam,230,80.7,60.8
+3087,Rotterdam,28,78.6,38.9
+3089,Rotterdam,51,69.6,0.6
+3111,Schiedam,159,81.2,66.8
+3112,Schiedam,271,80.7,60.8
+3113,Schiedam,11,78.8,40.7
+3114,Schiedam,184,79.6,48.5
+3116,Schiedam,102,82.6,82.8
+3117,Schiedam,272,82.5,81.8
+3118,Schiedam,115,80.9,63.2
+3119,Schiedam,200,81.9,75.1
+3121,Schiedam,89,82.4,80.7
+3122,Schiedam,169,81.9,75.1
+3123,Schiedam,146,80.3,56.2
+3124,Schiedam,107,80.5,58.5
+3131,Vlaardingen,303,78.7,39.8
+3132,Vlaardingen,262,78.8,40.7
+3133,Vlaardingen,62,75.1,15.0
+3134,Vlaardingen,173,80.3,56.2
+3135,Vlaardingen,237,80.3,56.2
+3136,Vlaardingen,245,81.2,66.8
+3137,Vlaardingen,215,80.3,56.2
+3141,Maassluis,164,78.6,38.9
+3142,Maassluis,112,76.9,25.8
+3143,Maassluis,71,75.8,18.8
+3144,Maassluis,129,76.0,20.0
+3145,Maassluis,125,76.9,25.8
+3146,Maassluis,80,75.8,18.8
+3147,Maassluis,23,75.2,15.5
+3151,Rotterdam,228,73.6,8.3
+3155,Midden-Delfland,157,79.7,49.5
+3161,Albrandswaard,246,77.4,29.3
+3162,Albrandswaard,69,77.5,30.0
+3171,Albrandswaard,131,79.2,44.5
+3172,Albrandswaard,17,77.5,30.0
+3176,Albrandswaard,33,77.3,28.6
+3181,Rotterdam,266,75.1,15.0
+3191,Rotterdam,209,77.3,28.6
+3192,Rotterdam,204,77.8,32.3
+3193,Rotterdam,151,78.9,41.6
+3194,Rotterdam,122,76.6,23.8
+3195,Rotterdam,136,75.4,16.6
+3201,Nissewaard,239,77.9,33.1
+3202,Nissewaard,191,79.0,42.6
+3203,Nissewaard,67,77.6,30.8
+3204,Nissewaard,138,78.3,36.3
+3205,Nissewaard,130,77.7,31.5
+3206,Nissewaard,161,77.3,28.6
+3207,Nissewaard,231,76.6,23.8
+3208,Nissewaard,96,78.9,41.6
+3209,Nissewaard,46,79.0,42.6
+3211,Nissewaard,56,75.1,15.0
+3212,Nissewaard,22,73.1,6.6
+3214,Nissewaard,158,75.3,16.0
+3216,Nissewaard,42,74.1,10.2
+3218,Nissewaard,79,75.9,19.4
+3221,Voorne aan Zee,120,78.4,37.1
+3222,Voorne aan Zee,107,77.9,33.1
+3223,Voorne aan Zee,236,76.3,21.9
+3224,Voorne aan Zee,166,77.8,32.3
+3225,Voorne aan Zee,128,77.3,28.6
+3227,Voorne aan Zee,30,74.1,10.2
+3231,Voorne aan Zee,110,76.9,25.8
+3232,Voorne aan Zee,185,77.7,31.5
+3233,Voorne aan Zee,243,76.1,20.6
+3234,Voorne aan Zee,25,73.3,7.2
+3235,Voorne aan Zee,194,75.2,15.5
+3237,Voorne aan Zee,58,74.7,13.0
+3238,Voorne aan Zee,60,73.8,9.0
+3241,Goeree-Overflakkee,158,75.7,18.2
+3243,Goeree-Overflakkee,35,74.6,12.5
+3244,Goeree-Overflakkee,49,75.2,15.5
+3245,Goeree-Overflakkee,162,75.7,18.2
+3247,Goeree-Overflakkee,133,76.2,21.3
+3248,Goeree-Overflakkee,55,75.0,14.5
+3249,Goeree-Overflakkee,40,72.6,5.1
+3251,Goeree-Overflakkee,84,74.1,10.2
+3252,Goeree-Overflakkee,75,72.0,3.6
+3253,Goeree-Overflakkee,192,73.6,8.3
+3255,Goeree-Overflakkee,103,73.6,8.3
+3256,Goeree-Overflakkee,34,70.0,0.8
+3257,Goeree-Overflakkee,76,70.9,1.7
+3258,Goeree-Overflakkee,50,72.3,4.3
+3261,Hoeksche Waard,236,74.5,12.0
+3262,Hoeksche Waard,213,76.7,24.5
+3263,Hoeksche Waard,72,76.6,23.8
+3264,Hoeksche Waard,101,76.3,21.9
+3265,Hoeksche Waard,45,72.6,5.1
+3267,Hoeksche Waard,59,71.3,2.3
+3271,Hoeksche Waard,104,74.7,13.0
+3273,Hoeksche Waard,53,72.7,5.4
+3274,Hoeksche Waard,90,74.9,14.0
+3281,Hoeksche Waard,206,72.8,5.6
+3284,Hoeksche Waard,92,71.0,1.8
+3286,Hoeksche Waard,98,75.5,17.1
+3291,Hoeksche Waard,179,74.5,12.0
+3292,Hoeksche Waard,13,68.7,0.3
+3293,Hoeksche Waard,13,69.8,0.7
+3295,Hoeksche Waard,206,75.6,17.7
+3297,Hoeksche Waard,161,74.9,14.0
+3299,Hoeksche Waard,80,73.3,7.2
+3311,Dordrecht,336,82.2,78.5
+3312,Dordrecht,260,82.9,85.7
+3313,Dordrecht,113,77.6,30.8
+3314,Dordrecht,301,81.2,66.8
+3315,Dordrecht,259,81.5,70.4
+3316,Dordrecht,13,75.0,14.5
+3317,Dordrecht,279,82.4,80.7
+3318,Dordrecht,130,82.5,81.8
+3319,Dordrecht,197,83.3,89.1
+3328,Dordrecht,259,82.4,80.7
+3329,Dordrecht,44,79.1,43.5
+3331,Zwijndrecht,220,80.1,53.9
+3332,Zwijndrecht,207,80.8,62.0
+3333,Zwijndrecht,139,79.6,48.5
+3334,Zwijndrecht,130,79.4,46.4
+3335,Zwijndrecht,94,80.7,60.8
+3341,Hendrik-Ido-Ambacht,180,79.9,51.7
+3342,Hendrik-Ido-Ambacht,122,80.8,62.0
+3343,Hendrik-Ido-Ambacht,105,80.0,52.8
+3344,Hendrik-Ido-Ambacht,114,80.0,52.8
+3351,Papendrecht,187,79.1,43.5
+3352,Papendrecht,65,80.1,53.9
+3353,Papendrecht,136,80.2,55.0
+3354,Papendrecht,69,81.1,65.6
+3355,Papendrecht,79,80.0,52.8
+3356,Papendrecht,104,79.5,47.5
+3361,Sliedrecht,136,77.4,29.3
+3362,Sliedrecht,218,78.9,41.6
+3363,Sliedrecht,130,80.0,52.8
+3364,Sliedrecht,19,79.2,44.5
+3366,Molenlanden,16,77.0,26.5
+3371,Hardinxveld-Giessendam,232,75.4,16.6
+3372,Hardinxveld-Giessendam,96,73.8,9.0
+3373,Hardinxveld-Giessendam,20,77.1,27.2
+3381,Molenlanden,101,77.1,27.2
+3401,IJsselstein,279,79.7,49.5
+3402,IJsselstein,235,78.7,39.8
+3403,IJsselstein,49,79.7,49.5
+3404,IJsselstein,210,77.1,27.2
+3405,Lopik,86,77.7,31.5
+3411,Lopik,211,74.3,11.1
+3412,Lopik,28,74.7,13.0
+3413,Lopik,10,73.1,6.6
+3415,Lopik,27,74.9,14.0
+3417,Montfoort,232,78.7,39.8
+3421,Oudewater,222,77.6,30.8
+3425,Oudewater,15,76.4,22.5
+3431,Nieuwegein,231,79.3,45.5
+3432,Nieuwegein,162,78.9,41.6
+3433,Nieuwegein,96,78.1,34.6
+3434,Nieuwegein,220,79.8,50.6
+3435,Nieuwegein,172,80.5,58.5
+3436,Nieuwegein,178,79.5,47.5
+3437,Nieuwegein,316,79.4,46.4
+3438,Nieuwegein,256,79.5,47.5
+3439,Nieuwegein,51,76.0,20.0
+3441,Woerden,97,82.0,76.2
+3442,Woerden,124,81.0,64.4
+3443,Woerden,174,82.4,80.7
+3445,Woerden,128,83.4,89.9
+3446,Woerden,148,80.0,52.8
+3447,Woerden,14,81.5,70.4
+3448,Woerden,204,80.8,62.0
+3449,Woerden,29,78.7,39.8
+3451,Utrecht,270,82.6,82.8
+3452,Utrecht,183,79.8,50.6
+3453,Utrecht,164,81.6,71.6
+3454,Utrecht,315,81.9,75.1
+3455,Utrecht,22,80.1,53.9
+3461,Montfoort,90,82.8,84.7
+3465,Bodegraven-Reeuwijk,57,78.0,33.8
+3466,Bodegraven-Reeuwijk,38,78.9,41.6
+3467,Oudewater,17,74.1,10.2
+3471,Woerden,103,81.7,72.7
+3474,Woerden,64,77.8,32.3
+3481,Woerden,224,79.0,42.6
+3511,Utrecht,329,82.7,83.8
+3512,Utrecht,260,83.6,91.3
+3513,Utrecht,144,81.8,73.9
+3514,Utrecht,181,83.6,91.3
+3515,Utrecht,132,83.3,89.1
+3521,Utrecht,160,80.7,60.8
+3522,Utrecht,239,81.3,68.0
+3523,Utrecht,225,83.4,89.9
+3524,Utrecht,302,82.7,83.8
+3525,Utrecht,125,80.9,63.2
+3526,Utrecht,248,80.7,60.8
+3527,Utrecht,269,80.1,53.9
+3531,Utrecht,266,80.8,62.0
+3532,Utrecht,153,79.3,45.5
+3533,Utrecht,204,81.6,71.6
+3534,Utrecht,42,78.3,36.3
+3541,Utrecht,130,80.0,52.8
+3542,Utrecht,52,74.0,9.8
+3543,Utrecht,133,81.2,66.8
+3544,Utrecht,270,82.1,77.4
+3545,Utrecht,41,77.9,33.1
+3551,Utrecht,182,80.8,62.0
+3552,Utrecht,156,81.1,65.6
+3553,Utrecht,191,80.9,63.2
+3554,Utrecht,167,81.3,68.0
+3555,Utrecht,193,80.1,53.9
+3561,Utrecht,231,82.9,85.7
+3562,Utrecht,198,82.5,81.8
+3563,Utrecht,184,82.2,78.5
+3564,Utrecht,232,81.8,73.9
+3565,Utrecht,43,76.9,25.8
+3571,Utrecht,283,83.1,87.5
+3572,Utrecht,332,84.1,94.2
+3573,Utrecht,91,83.0,86.6
+3581,Utrecht,321,84.9,97.2
+3582,Utrecht,292,84.0,93.7
+3583,Utrecht,216,84.6,96.3
+3584,Utrecht,161,82.0,76.2
+3585,Utrecht,12,81.2,66.8
+3601,Stichtse Vecht,215,80.8,62.0
+3602,Stichtse Vecht,64,77.9,33.1
+3603,Stichtse Vecht,77,81.0,64.4
+3604,Stichtse Vecht,47,77.0,26.5
+3605,Stichtse Vecht,170,76.4,22.5
+3606,Stichtse Vecht,15,74.8,13.5
+3607,Stichtse Vecht,255,77.1,27.2
+3608,Stichtse Vecht,63,79.4,46.4
+3611,Stichtse Vecht,20,78.7,39.8
+3612,Stichtse Vecht,42,75.8,18.8
+3615,De Bilt,32,76.7,24.5
+3621,Stichtse Vecht,275,77.0,26.5
+3626,Stichtse Vecht,21,71.5,2.6
+3628,Stichtse Vecht,89,78.7,39.8
+3631,Stichtse Vecht,12,74.2,10.6
+3632,Stichtse Vecht,126,77.5,30.0
+3633,Stichtse Vecht,64,72.2,4.0
+3634,Stichtse Vecht,14,71.6,2.8
+3641,De Ronde Venen,329,76.0,20.0
+3642,De Ronde Venen,75,75.3,16.0
+3643,De Ronde Venen,30,76.3,21.9
+3645,De Ronde Venen,196,75.7,18.2
+3646,De Ronde Venen,21,72.5,4.8
+3648,De Ronde Venen,170,76.2,21.3
+3651,Nieuwkoop,10,74.3,11.1
+3652,Nieuwkoop,18,73.5,7.9
+3701,Zeist,188,84.0,93.7
+3702,Zeist,98,83.3,89.1
+3703,Zeist,167,82.6,82.8
+3704,Zeist,272,81.8,73.9
+3705,Zeist,260,83.0,86.6
+3706,Zeist,126,81.6,71.6
+3707,Zeist,179,83.2,88.4
+3708,Zeist,124,82.8,84.7
+3711,Zeist,47,76.7,24.5
+3712,Zeist,55,79.4,46.4
+3721,De Bilt,222,80.8,62.0
+3722,De Bilt,143,81.2,66.8
+3723,De Bilt,281,80.1,53.9
+3731,De Bilt,162,82.3,79.6
+3732,De Bilt,142,83.5,90.6
+3734,Zeist,111,79.2,44.5
+3735,Zeist,53,78.8,40.7
+3737,De Bilt,55,79.0,42.6
+3738,De Bilt,149,79.9,51.7
+3739,De Bilt,42,78.8,40.7
+3741,Baarn,254,82.5,81.8
+3742,Baarn,247,82.3,79.6
+3743,Baarn,149,84.8,96.9
+3744,Baarn,44,79.6,48.5
+3749,Baarn,12,79.1,43.5
+3751,Bunschoten,212,75.8,18.8
+3752,Bunschoten,294,78.1,34.6
+3754,Bunschoten,17,74.3,11.1
+3755,Eemnes,234,79.9,51.7
+3761,Soest,143,83.8,92.5
+3762,Soest,213,81.7,72.7
+3763,Soest,51,79.1,43.5
+3764,Soest,139,84.3,95.1
+3765,Soest,118,82.6,82.8
+3766,Soest,173,81.9,75.1
+3768,Soest,145,82.5,81.8
+3769,Soest,179,80.0,52.8
+3771,Barneveld,286,79.1,43.5
+3772,Barneveld,339,78.8,40.7
+3773,Barneveld,73,78.2,35.5
+3774,Barneveld,112,74.2,10.6
+3775,Barneveld,20,72.4,4.5
+3776,Barneveld,45,71.7,3.0
+3781,Barneveld,281,78.1,34.6
+3784,Barneveld,44,74.4,11.5
+3785,Barneveld,41,76.5,23.1
+3791,Leusden,70,79.2,44.5
+3794,Barneveld,17,75.1,15.0
+3811,Amersfoort,227,83.9,93.1
+3812,Amersfoort,290,83.6,91.3
+3813,Amersfoort,320,82.7,83.8
+3814,Amersfoort,139,84.6,96.3
+3815,Amersfoort,283,83.3,89.1
+3816,Amersfoort,285,83.5,90.6
+3817,Amersfoort,293,84.6,96.3
+3818,Amersfoort,281,84.2,94.6
+3821,Amersfoort,23,78.4,37.1
+3822,Amersfoort,151,82.4,80.7
+3823,Amersfoort,231,81.5,70.4
+3824,Amersfoort,278,79.2,44.5
+3825,Amersfoort,219,80.5,58.5
+3826,Amersfoort,126,80.5,58.5
+3828,Amersfoort,254,82.3,79.6
+3829,Amersfoort,103,80.9,63.2
+3831,Leusden,336,81.4,69.2
+3832,Leusden,142,79.8,50.6
+3833,Leusden,189,81.6,71.6
+3834,Leusden,79,80.2,55.0
+3835,Leusden,12,78.9,41.6
+3841,Harderwijk,187,81.5,70.4
+3842,Harderwijk,167,80.0,52.8
+3843,Harderwijk,154,79.7,49.5
+3844,Harderwijk,258,80.8,62.0
+3845,Harderwijk,175,78.2,35.5
+3846,Harderwijk,21,76.0,20.0
+3847,Harderwijk,15,77.9,33.1
+3848,Harderwijk,82,80.6,59.6
+3849,Harderwijk,94,77.0,26.5
+3851,Ermelo,308,79.6,48.5
+3852,Ermelo,181,78.1,34.6
+3853,Ermelo,233,77.5,30.0
+3861,Nijkerk,290,79.1,43.5
+3862,Nijkerk,292,80.2,55.0
+3863,Nijkerk,177,79.5,47.5
+3864,Nijkerk,96,79.3,45.5
+3871,Nijkerk,266,82.5,81.8
+3881,Putten,284,77.6,30.8
+3882,Putten,298,77.3,28.6
+3886,Barneveld,74,74.0,9.8
+3888,Apeldoorn,72,73.6,8.3
+3891,Zeewolde,145,75.7,18.2
+3892,Zeewolde,152,76.8,25.1
+3893,Zeewolde,136,75.3,16.0
+3894,Zeewolde,102,73.8,9.0
+3896,Zeewolde,23,70.4,1.1
+3897,Zeewolde,21,68.7,0.3
+3898,Zeewolde,15,72.4,4.5
+3899,Zeewolde,30,69.7,0.6
+3901,Veenendaal,267,82.4,80.7
+3902,Veenendaal,227,82.0,76.2
+3903,Veenendaal,146,79.8,50.6
+3904,Veenendaal,302,82.2,78.5
+3905,Veenendaal,323,80.8,62.0
+3906,Veenendaal,136,82.3,79.6
+3907,Veenendaal,94,81.0,64.4
+3911,Rhenen,349,80.1,53.9
+3912,Rhenen,17,80.2,55.0
+3921,Rhenen,81,77.2,27.9
+3922,Rhenen,10,76.9,25.8
+3925,Scherpenzeel,252,77.6,30.8
+3927,Renswoude,109,77.9,33.1
+3931,Woudenberg,308,78.7,39.8
+3941,Utrechtse Heuvelrug,312,80.1,53.9
+3945,Wijk bij Duurstede,91,78.0,33.8
+3947,Wijk bij Duurstede,52,76.9,25.8
+3951,Utrechtse Heuvelrug,146,79.3,45.5
+3953,Utrechtse Heuvelrug,44,74.6,12.5
+3956,Utrechtse Heuvelrug,206,77.0,26.5
+3958,Utrechtse Heuvelrug,147,78.0,33.8
+3959,Utrechtse Heuvelrug,30,75.1,15.0
+3961,Wijk bij Duurstede,223,77.4,29.3
+3962,Wijk bij Duurstede,196,78.6,38.9
+3971,Utrechtse Heuvelrug,221,82.5,81.8
+3972,Utrechtse Heuvelrug,275,81.9,75.1
+3981,Bunnik,205,82.3,79.6
+3984,Bunnik,163,81.5,70.4
+3985,Bunnik,69,78.3,36.3
+3991,Houten,357,80.9,63.2
+3992,Houten,146,81.3,68.0
+3993,Houten,139,80.0,52.8
+3994,Houten,297,80.0,52.8
+3995,Houten,88,80.2,55.0
+3997,Houten,17,75.5,17.1
+3998,Houten,64,77.0,26.5
+3999,Houten,17,74.7,13.0
+4001,Tiel,311,79.3,45.5
+4002,Tiel,55,79.6,48.5
+4003,Tiel,183,77.9,33.1
+4005,Tiel,135,75.8,18.8
+4006,Tiel,95,79.2,44.5
+4007,Tiel,189,75.5,17.1
+4011,Buren,61,73.8,9.0
+4012,Buren,43,74.6,12.5
+4013,Tiel,19,75.0,14.5
+4014,Tiel,32,73.7,8.6
+4021,Buren,120,74.2,10.6
+4023,Buren,26,72.0,3.6
+4024,Buren,44,72.2,4.0
+4031,Buren,54,73.5,7.9
+4032,Buren,22,73.9,9.4
+4033,Buren,146,75.3,16.0
+4041,Neder-Betuwe,158,78.1,34.6
+4043,Neder-Betuwe,126,76.7,24.5
+4051,Neder-Betuwe,126,74.4,11.5
+4053,Neder-Betuwe,30,71.2,2.1
+4054,Neder-Betuwe,40,72.3,4.3
+4061,West Betuwe,57,74.1,10.2
+4063,West Betuwe,11,71.9,3.4
+4064,West Betuwe,26,71.6,2.8
+4101,Culemborg,223,80.4,57.3
+4102,Culemborg,196,78.8,40.7
+4103,Culemborg,54,79.3,45.5
+4104,Culemborg,31,75.8,18.8
+4105,Culemborg,230,78.9,41.6
+4106,Culemborg,28,77.6,30.8
+4107,Culemborg,18,73.4,7.5
+4111,Buren,24,76.9,25.8
+4112,Buren,95,78.1,34.6
+4115,Buren,14,74.3,11.1
+4116,Buren,98,76.7,24.5
+4117,Buren,17,74.1,10.2
+4119,Buren,18,74.0,9.8
+4121,Vijfheerenlanden,30,72.5,4.8
+4122,Vijfheerenlanden,22,72.5,4.8
+4124,Vijfheerenlanden,32,75.6,17.7
+4125,Vijfheerenlanden,71,73.9,9.4
+4126,Vijfheerenlanden,21,71.1,1.9
+4128,Vijfheerenlanden,68,75.0,14.5
+4131,Vijfheerenlanden,122,77.0,26.5
+4132,Vijfheerenlanden,131,76.8,25.1
+4133,Vijfheerenlanden,147,76.4,22.5
+4141,Vijfheerenlanden,141,76.9,25.8
+4142,Vijfheerenlanden,180,76.3,21.9
+4143,Vijfheerenlanden,149,76.3,21.9
+4145,Vijfheerenlanden,39,73.9,9.4
+4147,West Betuwe,83,75.9,19.4
+4151,West Betuwe,25,74.8,13.5
+4152,West Betuwe,30,73.7,8.6
+4153,West Betuwe,104,76.9,25.8
+4155,West Betuwe,15,72.4,4.5
+4156,West Betuwe,29,74.3,11.1
+4157,West Betuwe,23,72.1,3.8
+4158,West Betuwe,57,75.1,15.0
+4161,West Betuwe,64,75.3,16.0
+4171,West Betuwe,84,72.8,5.6
+4174,West Betuwe,31,71.8,3.2
+4175,West Betuwe,85,72.0,3.6
+4176,West Betuwe,27,71.3,2.3
+4181,West Betuwe,70,72.4,4.5
+4182,West Betuwe,17,72.5,4.8
+4184,West Betuwe,38,70.5,1.2
+4185,West Betuwe,21,71.5,2.6
+4191,West Betuwe,271,77.2,27.9
+4194,West Betuwe,107,75.7,18.2
+4196,West Betuwe,62,76.4,22.5
+4197,West Betuwe,41,76.3,21.9
+4201,Gorinchem,192,80.8,62.0
+4203,Gorinchem,12,76.7,24.5
+4204,Gorinchem,176,80.8,62.0
+4205,Gorinchem,264,80.0,52.8
+4206,Gorinchem,77,78.0,33.8
+4207,Gorinchem,235,80.2,55.0
+4208,Gorinchem,39,75.9,19.4
+4209,Molenlanden,39,75.4,16.6
+4211,West Betuwe,23,75.4,16.6
+4213,Gorinchem,23,77.6,30.8
+4214,West Betuwe,75,73.8,9.0
+4221,Molenlanden,40,74.5,12.0
+4223,Molenlanden,41,78.6,38.9
+4225,Molenlanden,44,74.5,12.0
+4231,Vijfheerenlanden,102,73.5,7.9
+4233,Vijfheerenlanden,80,71.5,2.6
+4235,Vijfheerenlanden,20,71.7,3.0
+4241,Molenlanden,105,77.4,29.3
+4243,Vijfheerenlanden,26,72.5,4.8
+4245,Vijfheerenlanden,37,72.3,4.3
+4247,Vijfheerenlanden,24,73.0,6.2
+4251,Altena,316,73.8,9.0
+4254,Altena,140,76.9,25.8
+4255,Altena,93,75.8,18.8
+4261,Altena,143,75.3,16.0
+4264,Altena,69,73.0,6.2
+4265,Altena,41,74.4,11.5
+4266,Altena,19,72.6,5.1
+4267,Altena,12,72.3,4.3
+4268,Altena,23,72.2,4.0
+4269,Altena,12,72.9,5.9
+4271,Altena,76,75.6,17.7
+4273,Altena,103,75.4,16.6
+4281,Altena,80,74.3,11.1
+4283,Altena,40,76.4,22.5
+4284,Altena,50,75.9,19.4
+4285,Altena,128,76.1,20.6
+4286,Altena,113,77.5,30.0
+4288,Altena,15,74.0,9.8
+4301,Schouwen-Duiveland,330,78.2,35.5
+4302,Schouwen-Duiveland,28,78.2,35.5
+4303,Schouwen-Duiveland,23,77.3,28.6
+4305,Schouwen-Duiveland,35,73.1,6.6
+4306,Schouwen-Duiveland,93,75.9,19.4
+4307,Schouwen-Duiveland,76,74.4,11.5
+4308,Schouwen-Duiveland,19,73.0,6.2
+4311,Schouwen-Duiveland,135,73.1,6.6
+4315,Schouwen-Duiveland,47,73.3,7.2
+4316,Schouwen-Duiveland,46,73.0,6.2
+4317,Schouwen-Duiveland,43,75.7,18.2
+4318,Schouwen-Duiveland,91,76.1,20.6
+4321,Schouwen-Duiveland,49,74.9,14.0
+4322,Schouwen-Duiveland,82,74.3,11.1
+4323,Schouwen-Duiveland,25,72.9,5.9
+4325,Schouwen-Duiveland,117,77.0,26.5
+4326,Schouwen-Duiveland,21,72.4,4.5
+4327,Schouwen-Duiveland,16,72.8,5.6
+4328,Schouwen-Duiveland,217,73.4,7.5
+4331,Middelburg,290,83.5,90.6
+4332,Middelburg,134,82.4,80.7
+4333,Middelburg,155,82.2,78.5
+4334,Middelburg,93,83.2,88.4
+4335,Middelburg,221,82.0,76.2
+4336,Middelburg,179,81.8,73.9
+4337,Middelburg,252,81.4,69.2
+4338,Middelburg,12,78.1,34.6
+4339,Middelburg,46,80.1,53.9
+4341,Middelburg,182,78.0,33.8
+4351,Veere,80,79.0,42.6
+4352,Veere,24,75.0,14.5
+4353,Veere,74,79.0,42.6
+4354,Veere,75,74.3,11.1
+4356,Veere,138,77.4,29.3
+4357,Veere,107,78.5,38.0
+4361,Veere,102,75.0,14.5
+4363,Veere,65,73.3,7.2
+4364,Veere,57,76.1,20.6
+4365,Veere,47,74.9,14.0
+4371,Veere,134,81.2,66.8
+4373,Veere,43,77.1,27.2
+4374,Veere,87,78.1,34.6
+4381,Vlissingen,298,80.5,58.5
+4382,Vlissingen,265,82.6,82.8
+4383,Vlissingen,105,84.2,94.6
+4384,Vlissingen,186,82.9,85.7
+4385,Vlissingen,124,82.6,82.8
+4386,Vlissingen,107,82.4,80.7
+4387,Vlissingen,17,80.0,52.8
+4388,Vlissingen,279,80.5,58.5
+4389,Vlissingen,28,79.0,42.6
+4401,Reimerswaal,203,75.2,15.5
+4411,Reimerswaal,124,75.7,18.2
+4413,Reimerswaal,126,78.1,34.6
+4414,Reimerswaal,51,73.5,7.9
+4415,Reimerswaal,13,73.9,9.4
+4416,Reimerswaal,135,74.9,14.0
+4417,Reimerswaal,68,74.4,11.5
+4421,Kapelle,251,79.5,47.5
+4423,Kapelle,17,73.6,8.3
+4424,Kapelle,103,76.3,21.9
+4431,Borsele,123,79.1,43.5
+4433,Borsele,35,74.5,12.0
+4434,Borsele,46,74.2,10.6
+4435,Borsele,36,72.1,3.8
+4436,Borsele,37,71.8,3.2
+4437,Borsele,24,71.2,2.1
+4438,Borsele,27,71.7,3.0
+4441,Borsele,55,74.5,12.0
+4443,Borsele,29,73.8,9.0
+4444,Borsele,30,76.3,21.9
+4451,Borsele,186,77.6,30.8
+4453,Borsele,73,76.4,22.5
+4454,Borsele,57,73.0,6.2
+4455,Borsele,44,72.8,5.6
+4456,Borsele,65,74.9,14.0
+4458,Goes,65,75.9,19.4
+4461,Goes,373,80.2,55.0
+4462,Goes,226,78.4,37.1
+4463,Goes,148,79.0,42.6
+4464,Goes,52,79.9,51.7
+4465,Goes,29,74.9,14.0
+4471,Goes,111,77.0,26.5
+4472,Goes,36,78.3,36.3
+4474,Goes,29,75.7,18.2
+4475,Goes,24,76.0,20.0
+4481,Goes,92,80.3,56.2
+4484,Noord-Beveland,103,74.1,10.2
+4485,Noord-Beveland,29,72.5,4.8
+4486,Noord-Beveland,76,73.1,6.6
+4491,Noord-Beveland,56,71.1,1.9
+4493,Noord-Beveland,167,72.3,4.3
+4494,Noord-Beveland,16,72.1,3.8
+4501,Sluis,193,73.0,6.2
+4503,Sluis,60,72.8,5.6
+4504,Sluis,33,71.7,3.0
+4505,Sluis,35,71.9,3.4
+4506,Sluis,103,72.6,5.1
+4507,Sluis,66,71.4,2.4
+4508,Sluis,37,71.7,3.0
+4511,Sluis,181,74.5,12.0
+4513,Sluis,36,70.4,1.1
+4515,Sluis,108,72.9,5.9
+4521,Terneuzen,76,73.7,8.6
+4522,Sluis,26,69.9,0.8
+4524,Sluis,130,75.8,18.8
+4525,Sluis,47,71.0,1.8
+4527,Sluis,99,74.9,14.0
+4528,Sluis,33,70.9,1.7
+4529,Sluis,45,71.0,1.8
+4531,Terneuzen,123,74.8,13.5
+4532,Terneuzen,188,76.2,21.3
+4533,Terneuzen,101,75.0,14.5
+4535,Terneuzen,108,77.0,26.5
+4536,Terneuzen,96,77.0,26.5
+4537,Terneuzen,119,74.4,11.5
+4538,Terneuzen,20,73.7,8.6
+4541,Terneuzen,93,74.3,11.1
+4542,Terneuzen,124,76.0,20.0
+4543,Terneuzen,104,75.1,15.0
+4551,Terneuzen,186,74.0,9.8
+4553,Terneuzen,88,77.3,28.6
+4554,Terneuzen,63,72.2,4.0
+4561,Hulst,318,76.3,21.9
+4562,Hulst,30,75.1,15.0
+4564,Hulst,98,75.0,14.5
+4566,Hulst,37,73.1,6.6
+4567,Hulst,75,76.8,25.1
+4568,Hulst,47,72.3,4.3
+4569,Hulst,49,71.8,3.2
+4571,Terneuzen,283,75.0,14.5
+4574,Terneuzen,47,71.4,2.4
+4575,Terneuzen,10,70.2,1.0
+4576,Terneuzen,84,70.5,1.2
+4581,Hulst,63,73.4,7.5
+4583,Hulst,16,72.2,4.0
+4584,Hulst,14,73.3,7.2
+4585,Hulst,33,70.8,1.5
+4586,Hulst,20,72.3,4.3
+4587,Hulst,102,73.8,9.0
+4588,Hulst,18,70.2,1.0
+4589,Hulst,20,71.3,2.3
+4611,Bergen op Zoom,312,80.7,60.8
+4612,Bergen op Zoom,14,76.8,25.1
+4613,Bergen op Zoom,85,80.2,55.0
+4614,Bergen op Zoom,214,81.0,64.4
+4615,Bergen op Zoom,137,80.6,59.6
+4616,Bergen op Zoom,24,78.8,40.7
+4617,Bergen op Zoom,117,77.9,33.1
+4621,Bergen op Zoom,117,80.9,63.2
+4622,Bergen op Zoom,22,78.6,38.9
+4623,Bergen op Zoom,90,80.4,57.3
+4624,Bergen op Zoom,174,81.7,72.7
+4625,Bergen op Zoom,88,80.1,53.9
+4631,Woensdrecht,258,77.6,30.8
+4634,Woensdrecht,52,75.3,16.0
+4635,Woensdrecht,76,79.2,44.5
+4641,Woensdrecht,196,76.1,20.6
+4645,Woensdrecht,132,74.3,11.1
+4651,Steenbergen,344,75.3,16.0
+4652,Steenbergen,15,77.5,30.0
+4655,Steenbergen,40,70.2,1.0
+4661,Bergen op Zoom,300,79.3,45.5
+4664,Bergen op Zoom,64,75.3,16.0
+4671,Steenbergen,187,71.3,2.3
+4675,Tholen,79,71.1,1.9
+4681,Steenbergen,86,75.2,15.5
+4691,Tholen,234,74.4,11.5
+4693,Tholen,82,70.9,1.7
+4694,Tholen,75,72.2,4.0
+4695,Tholen,145,71.4,2.4
+4696,Tholen,63,71.6,2.8
+4697,Tholen,129,71.8,3.2
+4698,Tholen,91,74.3,11.1
+4701,Roosendaal,203,81.4,69.2
+4702,Roosendaal,327,80.6,59.6
+4703,Roosendaal,233,80.9,63.2
+4704,Roosendaal,23,75.3,16.0
+4705,Roosendaal,29,76.7,24.5
+4706,Roosendaal,262,78.8,40.7
+4707,Roosendaal,335,79.8,50.6
+4708,Roosendaal,176,79.7,49.5
+4709,Roosendaal,72,78.7,39.8
+4711,Rucphen,234,76.3,21.9
+4714,Rucphen,154,77.2,27.9
+4715,Rucphen,149,77.4,29.3
+4721,Rucphen,41,74.0,9.8
+4724,Roosendaal,122,81.0,64.4
+4725,Roosendaal,48,73.2,6.9
+4726,Roosendaal,58,76.8,25.1
+4727,Roosendaal,21,73.7,8.6
+4731,Halderberge,339,79.1,43.5
+4735,Rucphen,74,78.4,37.1
+4741,Halderberge,171,78.9,41.6
+4744,Halderberge,76,80.0,52.8
+4751,Halderberge,242,76.0,20.0
+4754,Halderberge,41,72.1,3.8
+4756,Steenbergen,85,73.3,7.2
+4758,Moerdijk,66,73.8,9.0
+4759,Moerdijk,28,70.1,0.9
+4761,Moerdijk,328,76.3,21.9
+4762,Moerdijk,60,73.5,7.9
+4765,Moerdijk,67,72.9,5.9
+4771,Moerdijk,22,69.2,0.4
+4772,Moerdijk,10,70.1,0.9
+4781,Moerdijk,21,73.4,7.5
+4782,Moerdijk,26,73.5,7.9
+4791,Moerdijk,161,72.4,4.5
+4793,Moerdijk,165,71.6,2.8
+4794,Moerdijk,48,67.3,0.1
+4797,Moerdijk,107,70.3,1.0
+4811,Breda,365,82.1,77.4
+4812,Breda,208,80.6,59.6
+4813,Breda,189,79.7,49.5
+4814,Breda,238,79.4,46.4
+4815,Breda,100,80.0,52.8
+4816,Breda,119,81.2,66.8
+4817,Breda,308,81.5,70.4
+4818,Breda,182,83.1,87.5
+4819,Breda,85,83.1,87.5
+4822,Breda,154,79.9,51.7
+4823,Breda,144,77.1,27.2
+4824,Breda,237,79.5,47.5
+4825,Breda,27,76.1,20.6
+4826,Breda,187,79.7,49.5
+4827,Breda,122,80.4,57.3
+4834,Breda,241,81.9,75.1
+4835,Breda,135,83.1,87.5
+4836,Breda,42,73.3,7.2
+4837,Breda,65,81.8,73.9
+4838,Breda,47,75.2,15.5
+4839,Breda,18,77.3,28.6
+4841,Breda,267,79.2,44.5
+4844,Drimmelen,167,77.8,32.3
+4845,Drimmelen,57,74.3,11.1
+4847,Breda,187,78.6,38.9
+4849,Oosterhout,83,77.8,32.3
+4851,Breda,137,81.0,64.4
+4854,Breda,193,80.2,55.0
+4855,Alphen-Chaam,26,75.7,18.2
+4856,Alphen-Chaam,11,72.8,5.6
+4858,Alphen-Chaam,11,76.5,23.1
+4861,Alphen-Chaam,126,74.5,12.0
+4871,Etten-Leur,292,80.0,52.8
+4872,Etten-Leur,196,80.8,62.0
+4873,Etten-Leur,157,79.9,51.7
+4874,Etten-Leur,84,79.9,51.7
+4875,Etten-Leur,42,81.0,64.4
+4876,Etten-Leur,149,79.6,48.5
+4879,Etten-Leur,32,74.4,11.5
+4881,Zundert,224,72.7,5.4
+4882,Zundert,64,73.2,6.9
+4884,Zundert,60,70.1,0.9
+4885,Zundert,67,71.9,3.4
+4891,Zundert,184,76.8,25.1
+4901,Oosterhout,266,79.7,49.5
+4902,Oosterhout,206,78.3,36.3
+4903,Oosterhout,22,73.7,8.6
+4904,Oosterhout,257,78.4,37.1
+4905,Oosterhout,39,74.7,13.0
+4906,Oosterhout,85,73.8,9.0
+4907,Oosterhout,225,76.7,24.5
+4908,Oosterhout,64,75.5,17.1
+4909,Oosterhout,38,73.6,8.3
+4911,Oosterhout,40,74.9,14.0
+4921,Drimmelen,303,75.9,19.4
+4924,Drimmelen,31,71.0,1.8
+4926,Drimmelen,124,73.2,6.9
+4927,Drimmelen,52,74.4,11.5
+4931,Geertruidenberg,190,75.4,16.6
+4941,Geertruidenberg,250,76.5,23.1
+4942,Geertruidenberg,86,75.6,17.7
+4944,Geertruidenberg,64,73.4,7.5
+5011,Tilburg,228,80.4,57.3
+5012,Tilburg,113,80.1,53.9
+5013,Tilburg,22,77.7,31.5
+5014,Tilburg,228,79.9,51.7
+5015,Tilburg,21,76.7,24.5
+5017,Tilburg,130,81.5,70.4
+5018,Tilburg,89,80.8,62.0
+5021,Tilburg,258,81.3,68.0
+5022,Tilburg,179,81.1,65.6
+5025,Tilburg,291,81.6,71.6
+5026,Tilburg,17,79.1,43.5
+5032,Tilburg,169,81.2,66.8
+5035,Tilburg,141,75.3,16.0
+5036,Tilburg,131,78.7,39.8
+5037,Tilburg,246,82.0,76.2
+5038,Tilburg,296,81.3,68.0
+5041,Tilburg,167,80.1,53.9
+5042,Tilburg,301,79.4,46.4
+5043,Tilburg,206,78.8,40.7
+5044,Tilburg,209,80.3,56.2
+5045,Tilburg,281,77.4,29.3
+5046,Tilburg,240,79.9,51.7
+5049,Tilburg,147,79.1,43.5
+5051,Goirle,374,79.8,50.6
+5052,Goirle,95,79.0,42.6
+5053,Goirle,40,79.0,42.6
+5056,Tilburg,288,79.9,51.7
+5057,Tilburg,41,78.5,38.0
+5059,Oisterwijk,17,78.0,33.8
+5061,Oisterwijk,319,78.8,40.7
+5062,Oisterwijk,178,79.5,47.5
+5063,Oisterwijk,39,79.4,46.4
+5066,Oisterwijk,168,79.9,51.7
+5071,Tilburg,196,78.0,33.8
+5074,Tilburg,41,73.9,9.4
+5076,Oisterwijk,168,77.7,31.5
+5081,Hilvarenbeek,253,77.4,29.3
+5084,Hilvarenbeek,30,76.0,20.0
+5085,Hilvarenbeek,45,72.5,4.8
+5087,Hilvarenbeek,112,74.1,10.2
+5089,Hilvarenbeek,34,72.4,4.5
+5091,Oirschot,173,74.0,9.8
+5094,Reusel-De Mierden,66,72.8,5.6
+5095,Reusel-De Mierden,62,69.6,0.6
+5096,Reusel-De Mierden,29,69.7,0.6
+5101,Dongen,105,76.7,24.5
+5102,Dongen,152,74.6,12.5
+5103,Dongen,166,74.2,10.6
+5104,Dongen,148,76.0,20.0
+5105,Dongen,14,74.0,9.8
+5106,Dongen,31,71.7,3.0
+5109,Dongen,53,71.9,3.4
+5111,Baarle-Nassau,170,72.6,5.1
+5113,Baarle-Nassau,41,70.1,0.9
+5121,Gilze en Rijen,300,78.7,39.8
+5122,Gilze en Rijen,89,77.9,33.1
+5124,Gilze en Rijen,40,73.6,8.3
+5125,Gilze en Rijen,16,75.2,15.5
+5126,Gilze en Rijen,214,73.1,6.6
+5131,Alphen-Chaam,138,74.9,14.0
+5133,Goirle,89,79.0,42.6
+5141,Waalwijk,163,75.9,19.4
+5142,Waalwijk,204,75.2,15.5
+5143,Waalwijk,113,77.7,31.5
+5144,Waalwijk,232,77.2,27.9
+5146,Waalwijk,78,75.7,18.2
+5151,Heusden,334,76.1,20.6
+5152,Heusden,164,76.7,24.5
+5154,Heusden,48,76.5,23.1
+5156,Heusden,68,75.2,15.5
+5161,Waalwijk,232,74.9,14.0
+5165,Waalwijk,140,75.2,15.5
+5171,Loon op Zand,327,76.1,20.6
+5172,Loon op Zand,78,74.6,12.5
+5175,Loon op Zand,165,78.2,35.5
+5176,Loon op Zand,14,74.3,11.1
+5211,'s-Hertogenbosch,380,82.2,78.5
+5212,'s-Hertogenbosch,190,82.6,82.8
+5213,'s-Hertogenbosch,195,81.9,75.1
+5215,'s-Hertogenbosch,135,79.6,48.5
+5216,'s-Hertogenbosch,201,83.5,90.6
+5221,'s-Hertogenbosch,141,80.2,55.0
+5222,'s-Hertogenbosch,13,77.5,30.0
+5223,'s-Hertogenbosch,293,80.4,57.3
+5224,'s-Hertogenbosch,212,78.9,41.6
+5231,'s-Hertogenbosch,235,82.8,84.7
+5232,'s-Hertogenbosch,40,81.5,70.4
+5233,'s-Hertogenbosch,183,81.7,72.7
+5235,'s-Hertogenbosch,206,81.8,73.9
+5236,'s-Hertogenbosch,137,80.9,63.2
+5237,'s-Hertogenbosch,214,80.6,59.6
+5241,'s-Hertogenbosch,182,83.4,89.9
+5242,'s-Hertogenbosch,119,81.6,71.6
+5243,'s-Hertogenbosch,66,83.6,91.3
+5244,'s-Hertogenbosch,71,78.2,35.5
+5245,'s-Hertogenbosch,66,79.3,45.5
+5246,'s-Hertogenbosch,151,81.5,70.4
+5247,'s-Hertogenbosch,161,80.0,52.8
+5248,'s-Hertogenbosch,49,78.2,35.5
+5249,'s-Hertogenbosch,25,74.8,13.5
+5251,Heusden,337,78.0,33.8
+5252,Heusden,46,78.9,41.6
+5253,Heusden,80,77.3,28.6
+5254,Heusden,51,75.7,18.2
+5255,Heusden,23,74.2,10.6
+5256,Heusden,51,75.7,18.2
+5257,Heusden,11,71.7,3.0
+5258,Sint-Michielsgestel,267,78.9,41.6
+5261,Vught,178,84.3,95.1
+5262,Vught,308,82.2,78.5
+5263,Vught,130,82.7,83.8
+5266,Vught,24,77.1,27.2
+5268,Vught,148,78.0,33.8
+5271,Sint-Michielsgestel,288,78.6,38.9
+5272,Sint-Michielsgestel,44,78.8,40.7
+5275,Sint-Michielsgestel,118,77.8,32.3
+5281,Boxtel,217,78.0,33.8
+5282,Boxtel,166,78.6,38.9
+5283,Boxtel,296,77.2,27.9
+5291,Sint-Michielsgestel,44,78.0,33.8
+5292,Sint-Michielsgestel,12,76.9,25.8
+5293,Sint-Michielsgestel,20,79.5,47.5
+5294,Sint-Michielsgestel,10,78.1,34.6
+5296,Boxtel,64,76.8,25.1
+5298,Boxtel,157,77.6,30.8
+5301,Zaltbommel,323,79.7,49.5
+5302,Zaltbommel,45,79.5,47.5
+5305,Zaltbommel,53,71.9,3.4
+5306,Zaltbommel,86,74.4,11.5
+5307,Zaltbommel,26,71.8,3.2
+5308,Zaltbommel,60,74.3,11.1
+5311,Zaltbommel,64,76.8,25.1
+5313,Zaltbommel,19,72.8,5.6
+5314,Zaltbommel,56,75.5,17.1
+5315,Zaltbommel,26,74.5,12.0
+5316,Zaltbommel,12,73.0,6.2
+5317,Zaltbommel,43,73.7,8.6
+5321,Maasdriel,150,77.3,28.6
+5324,Maasdriel,106,77.8,32.3
+5325,Maasdriel,31,74.4,11.5
+5327,Maasdriel,23,76.4,22.5
+5328,Maasdriel,90,75.7,18.2
+5331,Maasdriel,197,75.6,17.7
+5334,Maasdriel,51,74.8,13.5
+5335,Maasdriel,19,74.1,10.2
+5341,Oss,189,82.5,81.8
+5342,Oss,204,80.5,58.5
+5343,Oss,143,80.6,59.6
+5344,Oss,208,80.6,59.6
+5345,Oss,323,81.1,65.6
+5346,Oss,140,81.6,71.6
+5347,Oss,48,77.7,31.5
+5348,Oss,215,79.8,50.6
+5349,Oss,31,74.3,11.1
+5351,Oss,218,78.0,33.8
+5352,Oss,19,74.6,12.5
+5356,Oss,10,74.5,12.0
+5357,Oss,17,73.2,6.9
+5358,Oss,16,77.2,27.9
+5361,Land van Cuijk,236,77.2,27.9
+5363,Land van Cuijk,46,74.6,12.5
+5364,Land van Cuijk,56,74.4,11.5
+5366,Oss,51,78.4,37.1
+5367,Oss,27,74.9,14.0
+5368,Oss,29,73.3,7.2
+5371,Oss,98,77.7,31.5
+5373,Oss,104,75.2,15.5
+5374,Maashorst,186,75.2,15.5
+5375,Maashorst,62,72.0,3.6
+5381,'s-Hertogenbosch,27,74.6,12.5
+5382,'s-Hertogenbosch,30,75.1,15.0
+5383,'s-Hertogenbosch,16,73.4,7.5
+5384,Bernheze,333,78.5,38.0
+5386,Oss,140,78.1,34.6
+5388,Bernheze,217,76.4,22.5
+5391,'s-Hertogenbosch,101,77.2,27.9
+5392,'s-Hertogenbosch,16,76.5,23.1
+5394,Oss,40,72.8,5.6
+5396,Oss,29,76.7,24.5
+5397,Oss,93,77.4,29.3
+5398,Oss,60,72.6,5.1
+5401,Maashorst,186,78.7,39.8
+5402,Maashorst,191,78.4,37.1
+5403,Maashorst,187,77.4,29.3
+5404,Maashorst,84,79.3,45.5
+5405,Maashorst,51,76.7,24.5
+5406,Maashorst,156,76.1,20.6
+5408,Maashorst,103,77.0,26.5
+5409,Maashorst,65,73.9,9.4
+5411,Maashorst,178,75.4,16.6
+5421,Gemert-Bakel,368,76.5,23.1
+5422,Gemert-Bakel,98,75.3,16.0
+5423,Gemert-Bakel,59,75.8,18.8
+5424,Gemert-Bakel,39,71.9,3.4
+5425,Gemert-Bakel,62,73.6,8.3
+5427,Boekel,218,76.2,21.3
+5428,Boekel,52,70.7,1.4
+5431,Land van Cuijk,301,79.5,47.5
+5432,Land van Cuijk,121,76.7,24.5
+5433,Land van Cuijk,12,76.2,21.3
+5434,Land van Cuijk,37,77.0,26.5
+5435,Land van Cuijk,22,77.4,29.3
+5437,Land van Cuijk,64,76.2,21.3
+5438,Land van Cuijk,44,73.1,6.6
+5441,Land van Cuijk,73,76.2,21.3
+5443,Land van Cuijk,83,75.3,16.0
+5445,Land van Cuijk,41,69.7,0.6
+5446,Land van Cuijk,102,74.5,12.0
+5447,Land van Cuijk,47,72.3,4.3
+5451,Land van Cuijk,205,75.9,19.4
+5453,Land van Cuijk,95,72.3,4.3
+5454,Land van Cuijk,57,72.3,4.3
+5455,Land van Cuijk,41,70.5,1.2
+5461,Meierijstad,137,77.3,28.6
+5462,Meierijstad,93,75.2,15.5
+5463,Meierijstad,191,76.8,25.1
+5464,Meierijstad,84,74.6,12.5
+5465,Meierijstad,50,72.8,5.6
+5466,Meierijstad,40,72.9,5.9
+5467,Meierijstad,165,76.3,21.9
+5469,Meierijstad,200,74.2,10.6
+5472,Bernheze,38,74.5,12.0
+5473,Bernheze,223,76.4,22.5
+5476,Bernheze,54,73.1,6.6
+5481,Meierijstad,236,79.3,45.5
+5482,Meierijstad,330,78.1,34.6
+5491,Meierijstad,303,75.5,17.1
+5492,Meierijstad,218,76.1,20.6
+5501,Veldhoven,129,79.0,42.6
+5502,Veldhoven,146,81.2,66.8
+5503,Veldhoven,192,80.2,55.0
+5504,Veldhoven,184,78.4,37.1
+5505,Veldhoven,141,79.1,43.5
+5506,Veldhoven,78,79.7,49.5
+5507,Veldhoven,95,78.5,38.0
+5508,Veldhoven,245,79.3,45.5
+5509,Veldhoven,66,79.9,51.7
+5511,Eersel,58,75.3,16.0
+5512,Eersel,68,73.9,9.4
+5513,Eersel,63,72.4,4.5
+5521,Eersel,292,76.2,21.3
+5524,Eersel,40,75.2,15.5
+5525,Eersel,59,74.1,10.2
+5527,Bladel,139,74.7,13.0
+5528,Bladel,68,71.1,1.9
+5529,Bladel,29,71.3,2.3
+5531,Bladel,277,72.7,5.4
+5534,Bladel,28,71.4,2.4
+5541,Reusel-De Mierden,233,72.2,4.0
+5551,Valkenswaard,247,78.1,34.6
+5552,Valkenswaard,179,77.0,26.5
+5553,Valkenswaard,50,79.3,45.5
+5554,Valkenswaard,243,77.9,33.1
+5555,Valkenswaard,92,76.4,22.5
+5556,Valkenswaard,54,72.6,5.1
+5561,Bergeijk,59,75.3,16.0
+5563,Bergeijk,62,76.2,21.3
+5571,Bergeijk,297,75.2,15.5
+5575,Bergeijk,86,70.9,1.7
+5581,Waalre,192,78.8,40.7
+5582,Waalre,144,80.1,53.9
+5583,Waalre,134,79.0,42.6
+5591,Heeze-Leende,255,78.1,34.6
+5595,Heeze-Leende,124,75.5,17.1
+5611,Eindhoven,318,80.7,60.8
+5612,Eindhoven,243,79.6,48.5
+5613,Eindhoven,177,81.0,64.4
+5614,Eindhoven,87,81.9,75.1
+5615,Eindhoven,190,82.6,82.8
+5616,Eindhoven,258,81.5,70.4
+5617,Eindhoven,28,80.3,56.2
+5621,Eindhoven,115,81.6,71.6
+5622,Eindhoven,181,81.5,70.4
+5623,Eindhoven,240,80.7,60.8
+5624,Eindhoven,155,81.6,71.6
+5625,Eindhoven,258,79.5,47.5
+5626,Eindhoven,93,79.1,43.5
+5627,Eindhoven,282,77.8,32.3
+5628,Eindhoven,258,79.4,46.4
+5629,Eindhoven,168,79.4,46.4
+5631,Eindhoven,167,80.8,62.0
+5632,Eindhoven,303,80.3,56.2
+5641,Eindhoven,209,80.0,52.8
+5642,Eindhoven,186,80.4,57.3
+5643,Eindhoven,215,80.6,59.6
+5644,Eindhoven,211,82.0,76.2
+5645,Eindhoven,106,80.1,53.9
+5646,Eindhoven,66,81.7,72.7
+5651,Eindhoven,86,80.0,52.8
+5652,Eindhoven,185,79.8,50.6
+5653,Eindhoven,190,80.0,52.8
+5654,Eindhoven,225,81.4,69.2
+5655,Eindhoven,107,79.6,48.5
+5658,Eindhoven,153,79.0,42.6
+5661,Geldrop-Mierlo,27,80.7,60.8
+5662,Geldrop-Mierlo,86,81.6,71.6
+5663,Geldrop-Mierlo,151,80.7,60.8
+5664,Geldrop-Mierlo,145,81.7,72.7
+5665,Geldrop-Mierlo,122,78.8,40.7
+5666,Geldrop-Mierlo,92,78.8,40.7
+5667,Geldrop-Mierlo,123,77.6,30.8
+5671,"Nuenen, Gerwen en Nederwetten",177,82.3,79.6
+5672,"Nuenen, Gerwen en Nederwetten",173,80.9,63.2
+5673,"Nuenen, Gerwen en Nederwetten",143,80.3,56.2
+5674,"Nuenen, Gerwen en Nederwetten",186,78.1,34.6
+5681,Best,40,78.1,34.6
+5682,Best,96,81.5,70.4
+5683,Best,224,80.4,57.3
+5684,Best,305,80.5,58.5
+5685,Best,130,79.5,47.5
+5688,Oirschot,324,76.8,25.1
+5689,Oirschot,10,76.4,22.5
+5691,Son en Breugel,318,77.9,33.1
+5692,Son en Breugel,88,73.5,7.9
+5694,Son en Breugel,125,75.1,15.0
+5701,Helmond,355,80.8,62.0
+5702,Helmond,289,80.6,59.6
+5703,Helmond,147,79.5,47.5
+5704,Helmond,196,80.9,63.2
+5705,Helmond,92,77.7,31.5
+5706,Helmond,342,80.8,62.0
+5707,Helmond,285,82.4,80.7
+5708,Helmond,249,80.2,55.0
+5709,Helmond,234,80.3,56.2
+5711,Someren,228,74.5,12.0
+5712,Someren,248,74.4,11.5
+5715,Someren,72,74.9,14.0
+5721,Asten,344,75.7,18.2
+5722,Asten,10,75.1,15.0
+5724,Asten,29,73.1,6.6
+5725,Asten,87,72.7,5.4
+5731,Geldrop-Mierlo,293,79.6,48.5
+5735,Laarbeek,153,80.1,53.9
+5737,Laarbeek,134,76.6,23.8
+5738,Laarbeek,70,72.5,4.8
+5741,Laarbeek,311,77.0,26.5
+5751,Deurne,315,80.8,62.0
+5752,Deurne,65,76.4,22.5
+5753,Deurne,111,79.1,43.5
+5754,Deurne,148,76.8,25.1
+5756,Deurne,55,75.6,17.7
+5757,Deurne,95,73.9,9.4
+5758,Deurne,72,72.3,4.3
+5759,Deurne,37,72.7,5.4
+5761,Gemert-Bakel,158,78.5,38.0
+5763,Gemert-Bakel,74,73.9,9.4
+5764,Gemert-Bakel,46,71.8,3.2
+5766,Horst aan de Maas,18,71.9,3.4
+5768,Peel en Maas,169,75.9,19.4
+5801,Venray,297,79.2,44.5
+5802,Venray,192,78.6,38.9
+5803,Venray,151,78.3,36.3
+5804,Venray,79,77.7,31.5
+5807,Venray,69,76.8,25.1
+5808,Venray,45,72.5,4.8
+5809,Venray,62,78.0,33.8
+5811,Venray,31,72.2,4.0
+5812,Venray,20,74.4,11.5
+5813,Venray,64,72.6,5.1
+5814,Venray,19,71.0,1.8
+5815,Venray,42,75.8,18.8
+5816,Venray,10,70.8,1.5
+5821,Land van Cuijk,75,76.5,23.1
+5823,Land van Cuijk,32,72.4,4.5
+5824,Land van Cuijk,17,75.0,14.5
+5825,Land van Cuijk,106,76.8,25.1
+5826,Land van Cuijk,14,73.6,8.3
+5827,Land van Cuijk,27,72.2,4.0
+5831,Land van Cuijk,330,78.7,39.8
+5835,Land van Cuijk,67,74.6,12.5
+5836,Land van Cuijk,52,77.9,33.1
+5841,Land van Cuijk,53,72.0,3.6
+5843,Land van Cuijk,24,71.2,2.1
+5844,Land van Cuijk,19,71.8,3.2
+5845,Land van Cuijk,114,74.9,14.0
+5846,Land van Cuijk,19,72.2,4.0
+5851,Bergen (L.),62,74.3,11.1
+5853,Bergen (L.),64,70.5,1.2
+5854,Bergen (L.),141,74.1,10.2
+5855,Bergen (L.),77,72.7,5.4
+5856,Bergen (L.),39,70.4,1.1
+5861,Venray,72,72.5,4.8
+5862,Venray,20,73.9,9.4
+5863,Venray,37,71.1,1.9
+5864,Horst aan de Maas,69,76.9,25.8
+5865,Horst aan de Maas,38,73.4,7.5
+5866,Horst aan de Maas,52,72.0,3.6
+5871,Horst aan de Maas,42,71.0,1.8
+5872,Horst aan de Maas,32,70.9,1.7
+5911,Venlo,163,82.8,84.7
+5912,Venlo,223,81.6,71.6
+5913,Venlo,227,83.5,90.6
+5914,Venlo,198,82.3,79.6
+5915,Venlo,172,81.4,69.2
+5916,Venlo,82,79.1,43.5
+5921,Venlo,182,82.3,79.6
+5922,Venlo,135,81.8,73.9
+5923,Venlo,58,81.9,75.1
+5924,Venlo,72,81.6,71.6
+5925,Venlo,84,81.8,73.9
+5926,Venlo,73,80.5,58.5
+5927,Venlo,35,79.7,49.5
+5928,Venlo,24,77.4,29.3
+5931,Venlo,219,82.4,80.7
+5932,Venlo,131,79.3,45.5
+5935,Venlo,92,82.4,80.7
+5941,Venlo,137,79.0,42.6
+5943,Venlo,31,75.4,16.6
+5944,Venlo,87,74.4,11.5
+5951,Venlo,151,76.7,24.5
+5953,Beesel,259,78.6,38.9
+5954,Beesel,79,77.4,29.3
+5961,Horst aan de Maas,309,75.6,17.7
+5962,Horst aan de Maas,48,74.5,12.0
+5963,Horst aan de Maas,53,75.0,14.5
+5964,Horst aan de Maas,39,73.7,8.6
+5966,Horst aan de Maas,64,73.5,7.9
+5971,Horst aan de Maas,138,77.9,33.1
+5973,Horst aan de Maas,60,75.5,17.1
+5975,Horst aan de Maas,186,77.5,30.0
+5976,Horst aan de Maas,39,75.4,16.6
+5977,Horst aan de Maas,13,71.5,2.6
+5981,Peel en Maas,203,78.8,40.7
+5984,Peel en Maas,30,77.6,30.8
+5985,Peel en Maas,48,72.7,5.4
+5986,Peel en Maas,62,74.8,13.5
+5987,Peel en Maas,33,75.5,17.1
+5988,Peel en Maas,148,78.3,36.3
+5991,Peel en Maas,188,78.0,33.8
+5993,Peel en Maas,197,75.2,15.5
+5995,Peel en Maas,127,78.3,36.3
+6001,Weert,208,83.5,90.6
+6002,Weert,162,81.4,69.2
+6003,Weert,117,81.4,69.2
+6004,Weert,268,80.9,63.2
+6005,Weert,127,78.5,38.0
+6006,Weert,319,81.1,65.6
+6011,Leudal,51,74.9,14.0
+6012,Leudal,20,72.9,5.9
+6013,Leudal,34,74.5,12.0
+6014,Leudal,65,75.4,16.6
+6015,Leudal,46,72.7,5.4
+6017,Maasgouw,82,77.5,30.0
+6019,Maasgouw,82,72.4,4.5
+6021,Cranendonck,277,75.4,16.6
+6023,Cranendonck,63,73.2,6.9
+6024,Cranendonck,45,74.3,11.1
+6026,Cranendonck,167,75.8,18.8
+6027,Cranendonck,61,75.1,15.0
+6028,Cranendonck,22,72.7,5.4
+6029,Heeze-Leende,63,73.8,9.0
+6031,Nederweert,276,77.0,26.5
+6034,Nederweert,53,74.7,13.0
+6035,Nederweert,127,72.0,3.6
+6037,Leudal,45,72.2,4.0
+6039,Weert,134,76.8,25.1
+6041,Roermond,299,81.8,73.9
+6042,Roermond,258,81.9,75.1
+6043,Roermond,231,80.8,62.0
+6044,Roermond,92,81.6,71.6
+6045,Roermond,151,82.4,80.7
+6049,Roermond,154,79.8,50.6
+6051,Maasgouw,193,76.3,21.9
+6061,Roerdalen,109,76.3,21.9
+6063,Roerdalen,78,74.8,13.5
+6065,Roerdalen,105,76.5,23.1
+6067,Maasgouw,119,76.7,24.5
+6071,Roermond,261,79.1,43.5
+6074,Roerdalen,108,79.9,51.7
+6075,Roerdalen,117,77.3,28.6
+6077,Roerdalen,114,77.3,28.6
+6081,Leudal,140,78.2,35.5
+6082,Leudal,31,76.1,20.6
+6083,Leudal,31,77.0,26.5
+6085,Leudal,108,81.1,65.6
+6086,Leudal,120,74.6,12.5
+6088,Leudal,115,75.9,19.4
+6089,Leudal,19,73.2,6.9
+6091,Nederweert,37,71.7,3.0
+6092,Nederweert,10,71.3,2.3
+6093,Leudal,178,76.6,23.8
+6095,Leudal,87,74.8,13.5
+6096,Leudal,61,76.9,25.8
+6097,Maasgouw,118,77.6,30.8
+6099,Maasgouw,58,77.1,27.2
+6101,Echt-Susteren,258,79.9,51.7
+6102,Echt-Susteren,126,80.3,56.2
+6104,Echt-Susteren,53,71.0,1.8
+6105,Echt-Susteren,54,74.1,10.2
+6107,Maasgouw,60,76.7,24.5
+6109,Maasgouw,30,74.6,12.5
+6111,Echt-Susteren,21,75.8,18.8
+6112,Echt-Susteren,25,75.6,17.7
+6114,Echt-Susteren,223,79.1,43.5
+6116,Echt-Susteren,49,75.3,16.0
+6118,Echt-Susteren,95,77.8,32.3
+6121,Sittard-Geleen,139,78.3,36.3
+6122,Sittard-Geleen,62,77.5,30.0
+6123,Sittard-Geleen,37,77.6,30.8
+6124,Sittard-Geleen,33,77.3,28.6
+6125,Sittard-Geleen,51,76.5,23.1
+6127,Sittard-Geleen,67,76.3,21.9
+6129,Stein,163,77.2,27.9
+6131,Sittard-Geleen,157,83.3,89.1
+6132,Sittard-Geleen,148,82.6,82.8
+6133,Sittard-Geleen,92,83.6,91.3
+6134,Sittard-Geleen,73,82.2,78.5
+6135,Sittard-Geleen,153,82.2,78.5
+6136,Sittard-Geleen,205,81.6,71.6
+6137,Sittard-Geleen,224,81.7,72.7
+6141,Sittard-Geleen,69,81.9,75.1
+6142,Sittard-Geleen,44,80.8,62.0
+6143,Sittard-Geleen,35,78.4,37.1
+6151,Sittard-Geleen,136,83.0,86.6
+6155,Beekdaelen,52,80.2,55.0
+6161,Sittard-Geleen,182,81.2,66.8
+6162,Sittard-Geleen,112,83.0,86.6
+6163,Sittard-Geleen,239,81.3,68.0
+6164,Sittard-Geleen,150,82.1,77.4
+6165,Sittard-Geleen,153,82.6,82.8
+6166,Sittard-Geleen,150,84.1,94.2
+6171,Stein,307,79.0,42.6
+6174,Beekdaelen,17,81.6,71.6
+6176,Beek,80,79.3,45.5
+6181,Stein,223,78.0,33.8
+6191,Beek,314,79.6,48.5
+6211,Maastricht,298,82.7,83.8
+6212,Maastricht,128,84.4,95.5
+6213,Maastricht,121,82.6,82.8
+6214,Maastricht,128,83.5,90.6
+6215,Maastricht,187,80.1,53.9
+6216,Maastricht,183,82.0,76.2
+6217,Maastricht,226,82.5,81.8
+6218,Maastricht,187,80.4,57.3
+6219,Maastricht,62,80.5,58.5
+6221,Maastricht,192,81.5,70.4
+6222,Maastricht,149,81.1,65.6
+6223,Maastricht,81,79.1,43.5
+6224,Maastricht,227,80.5,58.5
+6225,Maastricht,143,82.4,80.7
+6226,Maastricht,179,82.4,80.7
+6227,Maastricht,191,82.8,84.7
+6228,Maastricht,147,81.6,71.6
+6229,Maastricht,173,81.0,64.4
+6231,Meerssen,197,81.7,72.7
+6235,Meerssen,83,78.6,38.9
+6237,Meerssen,15,75.5,17.1
+6241,Meerssen,133,80.8,62.0
+6243,Meerssen,78,77.0,26.5
+6245,Eijsden-Margraten,245,78.0,33.8
+6247,Eijsden-Margraten,84,81.2,66.8
+6251,Eijsden-Margraten,12,77.7,31.5
+6255,Eijsden-Margraten,42,72.5,4.8
+6261,Eijsden-Margraten,27,76.3,21.9
+6262,Eijsden-Margraten,25,75.3,16.0
+6265,Eijsden-Margraten,38,77.6,30.8
+6267,Eijsden-Margraten,95,80.3,56.2
+6268,Eijsden-Margraten,20,79.7,49.5
+6269,Eijsden-Margraten,111,79.0,42.6
+6271,Gulpen-Wittem,118,80.1,53.9
+6274,Gulpen-Wittem,17,73.7,8.6
+6276,Gulpen-Wittem,10,73.6,8.3
+6277,Gulpen-Wittem,13,73.1,6.6
+6281,Gulpen-Wittem,62,76.5,23.1
+6285,Gulpen-Wittem,38,73.7,8.6
+6286,Gulpen-Wittem,53,75.7,18.2
+6287,Gulpen-Wittem,53,77.2,27.9
+6291,Vaals,195,77.2,27.9
+6294,Vaals,44,75.0,14.5
+6295,Vaals,22,73.7,8.6
+6301,Valkenburg aan de Geul,286,81.9,75.1
+6305,Valkenburg aan de Geul,38,80.5,58.5
+6311,Voerendaal,24,81.2,66.8
+6321,Gulpen-Wittem,79,79.9,51.7
+6325,Valkenburg aan de Geul,112,81.0,64.4
+6333,Beekdaelen,90,76.1,20.6
+6336,Beekdaelen,118,77.8,32.3
+6343,Voerendaal,109,81.2,66.8
+6351,Simpelveld,148,78.1,34.6
+6361,Beekdaelen,203,78.9,41.6
+6363,Beekdaelen,60,77.4,29.3
+6365,Beekdaelen,71,79.9,51.7
+6367,Voerendaal,234,81.6,71.6
+6369,Simpelveld,166,80.7,60.8
+6371,Landgraaf,189,82.3,79.6
+6372,Landgraaf,271,81.9,75.1
+6373,Landgraaf,233,81.3,68.0
+6374,Landgraaf,305,80.4,57.3
+6411,Heerlen,247,82.8,84.7
+6412,Heerlen,217,81.8,73.9
+6413,Heerlen,287,80.3,56.2
+6414,Heerlen,219,79.6,48.5
+6415,Heerlen,196,83.6,91.3
+6416,Heerlen,165,83.1,87.5
+6417,Heerlen,198,84.1,94.2
+6418,Heerlen,223,80.7,60.8
+6419,Heerlen,102,82.9,85.7
+6422,Heerlen,25,76.3,21.9
+6431,Heerlen,260,81.4,69.2
+6432,Heerlen,141,81.7,72.7
+6433,Heerlen,141,80.5,58.5
+6436,Beekdaelen,72,81.6,71.6
+6438,Beekdaelen,107,79.8,50.6
+6439,Beekdaelen,35,78.7,39.8
+6441,Brunssum,218,79.7,49.5
+6442,Brunssum,70,79.5,47.5
+6443,Brunssum,105,80.6,59.6
+6444,Brunssum,160,78.3,36.3
+6445,Brunssum,84,80.4,57.3
+6446,Brunssum,133,80.2,55.0
+6447,Beekdaelen,56,77.7,31.5
+6451,Beekdaelen,149,77.2,27.9
+6454,Beekdaelen,26,73.7,8.6
+6456,Beekdaelen,26,74.9,14.0
+6461,Kerkrade,214,82.2,78.5
+6462,Kerkrade,187,79.3,45.5
+6463,Kerkrade,135,81.9,75.1
+6464,Kerkrade,115,81.8,73.9
+6465,Kerkrade,58,79.0,42.6
+6466,Kerkrade,228,81.7,72.7
+6467,Kerkrade,123,81.7,72.7
+6469,Kerkrade,19,82.5,81.8
+6471,Kerkrade,166,83.2,88.4
+6511,Nijmegen,358,84.0,93.7
+6512,Nijmegen,148,83.9,93.1
+6515,Nijmegen,151,81.4,69.2
+6521,Nijmegen,223,86.7,99.7
+6522,Nijmegen,170,86.2,99.4
+6523,Nijmegen,256,85.3,98.2
+6524,Nijmegen,304,85.5,98.5
+6525,Nijmegen,287,84.9,97.2
+6531,Nijmegen,296,83.9,93.1
+6532,Nijmegen,175,82.5,81.8
+6533,Nijmegen,338,83.7,91.9
+6534,Nijmegen,121,81.8,73.9
+6535,Nijmegen,221,81.5,70.4
+6536,Nijmegen,127,80.4,57.3
+6537,Nijmegen,292,80.5,58.5
+6538,Nijmegen,328,80.1,53.9
+6541,Nijmegen,250,82.1,77.4
+6542,Nijmegen,223,83.2,88.4
+6543,Nijmegen,244,84.0,93.7
+6544,Nijmegen,176,78.2,35.5
+6545,Nijmegen,134,79.0,42.6
+6546,Nijmegen,223,78.8,40.7
+6551,Beuningen,93,78.3,36.3
+6561,Berg en Dal,157,81.4,69.2
+6562,Berg en Dal,256,79.1,43.5
+6564,Berg en Dal,48,82.0,76.2
+6566,Berg en Dal,183,73.3,7.2
+6571,Berg en Dal,60,81.0,64.4
+6572,Berg en Dal,25,81.7,72.7
+6573,Berg en Dal,112,81.9,75.1
+6576,Berg en Dal,87,78.6,38.9
+6578,Berg en Dal,48,75.1,15.0
+6579,Berg en Dal,17,74.2,10.6
+6581,Heumen,290,81.6,71.6
+6582,Heumen,68,78.2,35.5
+6584,Mook en Middelaar,96,82.6,82.8
+6585,Mook en Middelaar,104,79.7,49.5
+6586,Mook en Middelaar,17,77.0,26.5
+6587,Mook en Middelaar,27,78.3,36.3
+6591,Gennep,248,76.9,25.8
+6595,Gennep,70,74.6,12.5
+6596,Gennep,93,77.0,26.5
+6598,Gennep,74,72.4,4.5
+6599,Gennep,33,73.2,6.9
+6601,Wijchen,281,80.1,53.9
+6602,Wijchen,217,82.1,77.4
+6603,Wijchen,145,79.8,50.6
+6604,Wijchen,111,79.7,49.5
+6605,Wijchen,266,79.9,51.7
+6606,Wijchen,13,73.4,7.5
+6611,Heumen,86,78.1,34.6
+6612,Heumen,18,76.8,25.1
+6613,Wijchen,25,77.1,27.2
+6616,Wijchen,33,75.9,19.4
+6617,Wijchen,62,76.9,25.8
+6621,West Maas en Waal,104,73.9,9.4
+6624,Maasdriel,49,72.1,3.8
+6626,West Maas en Waal,59,72.5,4.8
+6627,West Maas en Waal,48,74.6,12.5
+6628,West Maas en Waal,22,74.6,12.5
+6629,West Maas en Waal,40,73.8,9.0
+6631,Druten,52,75.8,18.8
+6634,Wijchen,30,72.8,5.6
+6641,Beuningen,333,79.4,46.4
+6642,Beuningen,80,78.9,41.6
+6644,Beuningen,114,79.1,43.5
+6645,Beuningen,58,75.6,17.7
+6651,Druten,248,77.5,30.0
+6652,Druten,50,77.9,33.1
+6653,Druten,59,73.9,9.4
+6654,Druten,50,75.6,17.7
+6655,Druten,32,76.7,24.5
+6657,West Maas en Waal,71,74.9,14.0
+6658,West Maas en Waal,194,74.4,11.5
+6659,West Maas en Waal,81,72.6,5.1
+6661,Overbetuwe,345,82.0,76.2
+6662,Overbetuwe,293,81.7,72.7
+6663,Nijmegen,236,81.3,68.0
+6665,Overbetuwe,114,78.7,39.8
+6666,Overbetuwe,146,79.0,42.6
+6668,Overbetuwe,33,77.8,32.3
+6669,Neder-Betuwe,131,73.8,9.0
+6671,Overbetuwe,134,81.9,75.1
+6672,Overbetuwe,12,78.8,40.7
+6673,Overbetuwe,68,79.1,43.5
+6674,Overbetuwe,91,77.7,31.5
+6675,Overbetuwe,70,75.5,17.1
+6677,Overbetuwe,17,75.1,15.0
+6678,Overbetuwe,60,80.7,60.8
+6681,Lingewaard,297,80.8,62.0
+6684,Lingewaard,10,79.0,42.6
+6685,Lingewaard,49,77.7,31.5
+6686,Lingewaard,76,76.2,21.3
+6687,Lingewaard,75,75.8,18.8
+6691,Lingewaard,180,75.8,18.8
+6701,Wageningen,102,84.3,95.1
+6702,Wageningen,82,81.0,64.4
+6703,Wageningen,122,82.0,76.2
+6704,Wageningen,31,80.8,62.0
+6705,Wageningen,64,79.5,47.5
+6706,Wageningen,154,82.0,76.2
+6707,Wageningen,140,81.7,72.7
+6708,Wageningen,273,80.7,60.8
+6709,Wageningen,78,80.2,55.0
+6711,Ede,304,84.1,94.2
+6712,Ede,135,82.3,79.6
+6713,Ede,268,81.4,69.2
+6714,Ede,166,81.7,72.7
+6715,Ede,163,81.2,66.8
+6716,Ede,175,79.9,51.7
+6717,Ede,354,81.5,70.4
+6718,Ede,172,79.2,44.5
+6721,Ede,347,82.0,76.2
+6731,Ede,78,74.5,12.0
+6732,Ede,86,74.1,10.2
+6733,Ede,80,75.2,15.5
+6741,Ede,305,79.6,48.5
+6744,Ede,71,80.4,57.3
+6745,Ede,18,77.9,33.1
+6811,Arnhem,184,82.8,84.7
+6812,Arnhem,77,81.5,70.4
+6813,Arnhem,109,83.8,92.5
+6814,Arnhem,185,84.2,94.6
+6815,Arnhem,118,83.7,91.9
+6816,Arnhem,53,79.2,44.5
+6821,Arnhem,176,85.0,97.5
+6822,Arnhem,194,82.6,82.8
+6823,Arnhem,224,83.9,93.1
+6824,Arnhem,247,84.0,93.7
+6825,Arnhem,174,79.6,48.5
+6826,Arnhem,252,81.2,66.8
+6827,Arnhem,46,77.2,27.9
+6828,Arnhem,293,80.9,63.2
+6831,Arnhem,117,79.5,47.5
+6832,Arnhem,127,81.2,66.8
+6833,Arnhem,153,81.5,70.4
+6834,Arnhem,86,78.4,37.1
+6835,Arnhem,156,81.8,73.9
+6836,Arnhem,253,80.5,58.5
+6841,Arnhem,116,82.3,79.6
+6842,Arnhem,69,84.1,94.2
+6843,Arnhem,315,82.0,76.2
+6844,Arnhem,101,80.2,55.0
+6845,Arnhem,159,80.6,59.6
+6846,Arnhem,239,78.7,39.8
+6851,Lingewaard,258,78.4,37.1
+6852,Lingewaard,211,78.5,38.0
+6861,Renkum,169,83.3,89.1
+6862,Renkum,198,83.2,88.4
+6865,Renkum,169,81.3,68.0
+6866,Renkum,103,80.6,59.6
+6869,Renkum,24,81.1,65.6
+6871,Renkum,269,79.6,48.5
+6874,Renkum,41,78.8,40.7
+6881,Rheden,295,84.0,93.7
+6882,Rheden,218,80.6,59.6
+6883,Rheden,150,80.6,59.6
+6891,Rozendaal,66,83.5,90.6
+6901,Zevenaar,229,84.0,93.7
+6902,Zevenaar,33,79.4,46.4
+6903,Zevenaar,195,81.4,69.2
+6904,Zevenaar,226,81.5,70.4
+6905,Zevenaar,116,79.9,51.7
+6909,Zevenaar,70,76.7,24.5
+6911,Zevenaar,68,78.0,33.8
+6913,Zevenaar,31,76.4,22.5
+6914,Zevenaar,33,77.5,30.0
+6915,Zevenaar,108,76.8,25.1
+6916,Zevenaar,80,75.7,18.2
+6917,Zevenaar,28,69.6,0.6
+6921,Duiven,338,80.1,53.9
+6922,Duiven,167,79.9,51.7
+6923,Duiven,73,79.3,45.5
+6924,Duiven,37,76.7,24.5
+6931,Westervoort,215,80.4,57.3
+6932,Westervoort,177,80.5,58.5
+6941,Montferland,144,78.9,41.6
+6942,Montferland,336,78.7,39.8
+6951,Rheden,205,79.2,44.5
+6952,Rheden,134,81.1,65.6
+6953,Rheden,59,80.8,62.0
+6955,Rheden,43,80.1,53.9
+6956,Rheden,32,77.6,30.8
+6957,Rheden,43,75.4,16.6
+6961,Brummen,311,74.4,11.5
+6964,Brummen,40,76.0,20.0
+6971,Brummen,275,80.4,57.3
+6974,Brummen,31,76.7,24.5
+6975,Brummen,13,76.3,21.9
+6981,Doesburg,165,79.3,45.5
+6982,Doesburg,78,77.5,30.0
+6983,Doesburg,84,77.1,27.2
+6986,Zevenaar,52,76.2,21.3
+6987,Zevenaar,94,76.2,21.3
+6988,Zevenaar,36,73.6,8.3
+6991,Rheden,222,80.3,56.2
+6994,Rheden,52,78.8,40.7
+6996,Bronckhorst,49,76.6,23.8
+6997,Bronckhorst,24,77.7,31.5
+6998,Bronckhorst,27,77.0,26.5
+6999,Bronckhorst,61,75.7,18.2
+7001,Doetinchem,143,81.1,65.6
+7002,Doetinchem,200,79.1,43.5
+7003,Doetinchem,81,81.3,68.0
+7004,Doetinchem,136,78.3,36.3
+7005,Doetinchem,33,79.4,46.4
+7006,Doetinchem,217,80.4,57.3
+7007,Doetinchem,172,80.5,58.5
+7008,Doetinchem,39,78.5,38.0
+7009,Doetinchem,197,80.2,55.0
+7011,Doetinchem,157,78.7,39.8
+7021,Bronckhorst,277,77.2,27.9
+7025,Bronckhorst,80,73.8,9.0
+7031,Doetinchem,204,79.9,51.7
+7035,Montferland,57,78.2,35.5
+7036,Montferland,15,74.7,13.0
+7037,Montferland,75,76.6,23.8
+7038,Montferland,85,77.8,32.3
+7039,Montferland,41,73.4,7.5
+7041,Montferland,240,74.4,11.5
+7044,Montferland,20,73.2,6.9
+7045,Montferland,31,73.7,8.6
+7047,Montferland,43,76.6,23.8
+7048,Montferland,10,76.5,23.1
+7051,Oude IJsselstreek,192,77.0,26.5
+7054,Oude IJsselstreek,54,74.4,11.5
+7055,Oude IJsselstreek,39,72.5,4.8
+7061,Oude IJsselstreek,144,80.2,55.0
+7064,Oude IJsselstreek,166,78.4,37.1
+7065,Oude IJsselstreek,43,73.8,9.0
+7071,Oude IJsselstreek,271,77.7,31.5
+7075,Oude IJsselstreek,61,79.0,42.6
+7076,Oude IJsselstreek,28,75.3,16.0
+7077,Oude IJsselstreek,20,72.7,5.4
+7078,Oude IJsselstreek,40,74.2,10.6
+7081,Oude IJsselstreek,135,76.1,20.6
+7083,Oude IJsselstreek,18,73.0,6.2
+7084,Oude IJsselstreek,40,73.5,7.9
+7091,Aalten,219,76.4,22.5
+7095,Aalten,50,73.3,7.2
+7101,Winterswijk,349,81.4,69.2
+7102,Winterswijk,125,79.2,44.5
+7103,Winterswijk,182,81.0,64.4
+7104,Winterswijk,60,75.6,17.7
+7105,Winterswijk,14,75.6,17.7
+7107,Winterswijk,28,75.5,17.1
+7108,Winterswijk,41,74.8,13.5
+7109,Winterswijk,27,76.1,20.6
+7115,Winterswijk,15,76.6,23.8
+7119,Winterswijk,16,76.8,25.1
+7121,Aalten,246,77.9,33.1
+7122,Aalten,248,76.4,22.5
+7123,Aalten,28,76.7,24.5
+7126,Aalten,53,78.7,39.8
+7131,Oost Gelre,293,77.3,28.6
+7132,Oost Gelre,68,75.5,17.1
+7134,Oost Gelre,43,76.3,21.9
+7135,Oost Gelre,39,70.9,1.7
+7136,Oost Gelre,67,73.1,6.6
+7137,Oost Gelre,56,77.1,27.2
+7141,Oost Gelre,287,78.1,34.6
+7142,Oost Gelre,30,74.8,13.5
+7151,Berkelland,237,75.8,18.8
+7152,Berkelland,114,75.4,16.6
+7156,Berkelland,107,74.0,9.8
+7157,Berkelland,49,72.8,5.6
+7161,Berkelland,309,76.2,21.3
+7165,Berkelland,40,73.6,8.3
+7201,Zutphen,228,83.9,93.1
+7202,Zutphen,57,81.6,71.6
+7203,Zutphen,142,82.7,83.8
+7204,Zutphen,291,84.0,93.7
+7205,Zutphen,72,82.8,84.7
+7206,Zutphen,136,83.3,89.1
+7207,Zutphen,206,80.1,53.9
+7211,Lochem,144,79.4,46.4
+7213,Lochem,166,79.2,44.5
+7214,Lochem,104,79.9,51.7
+7215,Lochem,37,76.2,21.3
+7216,Lochem,17,72.7,5.4
+7217,Lochem,75,74.5,12.0
+7218,Lochem,72,76.9,25.8
+7221,Bronckhorst,84,76.5,23.1
+7223,Bronckhorst,47,74.7,13.0
+7226,Bronckhorst,15,75.7,18.2
+7227,Bronckhorst,31,73.0,6.2
+7231,Zutphen,195,83.7,91.9
+7232,Zutphen,75,82.5,81.8
+7233,Bronckhorst,12,77.3,28.6
+7234,Bronckhorst,21,77.4,29.3
+7241,Lochem,276,79.4,46.4
+7242,Lochem,156,80.0,52.8
+7244,Lochem,89,74.9,14.0
+7245,Lochem,166,74.4,11.5
+7251,Bronckhorst,277,79.9,51.7
+7255,Bronckhorst,222,76.2,21.3
+7256,Bronckhorst,51,75.5,17.1
+7261,Berkelland,291,77.0,26.5
+7263,Oost Gelre,33,71.1,1.9
+7271,Berkelland,268,75.6,17.7
+7273,Berkelland,25,72.6,5.1
+7274,Berkelland,65,74.0,9.8
+7275,Berkelland,43,72.6,5.1
+7311,Apeldoorn,299,84.1,94.2
+7312,Apeldoorn,316,83.1,87.5
+7313,Apeldoorn,101,83.8,92.5
+7314,Apeldoorn,210,85.1,97.7
+7315,Apeldoorn,155,84.8,96.9
+7316,Apeldoorn,222,85.1,97.7
+7317,Apeldoorn,38,80.5,58.5
+7321,Apeldoorn,146,79.7,49.5
+7322,Apeldoorn,272,81.1,65.6
+7323,Apeldoorn,292,80.2,55.0
+7324,Apeldoorn,59,77.8,32.3
+7325,Apeldoorn,249,79.8,50.6
+7326,Apeldoorn,225,80.3,56.2
+7327,Apeldoorn,146,79.9,51.7
+7328,Apeldoorn,197,80.7,60.8
+7329,Apeldoorn,70,82.6,82.8
+7331,Apeldoorn,321,81.1,65.6
+7332,Apeldoorn,24,80.4,57.3
+7333,Apeldoorn,239,81.4,69.2
+7334,Apeldoorn,72,81.9,75.1
+7335,Apeldoorn,176,83.7,91.9
+7336,Apeldoorn,19,80.8,62.0
+7339,Apeldoorn,178,81.9,75.1
+7341,Apeldoorn,27,75.3,16.0
+7345,Apeldoorn,74,77.0,26.5
+7346,Apeldoorn,11,75.5,17.1
+7348,Apeldoorn,10,71.2,2.1
+7351,Apeldoorn,60,75.2,15.5
+7361,Apeldoorn,135,80.0,52.8
+7364,Apeldoorn,44,77.0,26.5
+7371,Apeldoorn,110,74.3,11.1
+7381,Apeldoorn,54,76.9,25.8
+7382,Voorst,50,79.2,44.5
+7383,Voorst,98,80.0,52.8
+7384,Voorst,93,77.1,27.2
+7391,Voorst,344,80.7,60.8
+7392,Voorst,20,82.1,77.4
+7395,Voorst,29,76.6,23.8
+7396,Voorst,71,78.3,36.3
+7397,Voorst,22,73.3,7.2
+7399,Brummen,26,78.4,37.1
+7411,Deventer,293,82.4,80.7
+7412,Deventer,327,82.2,78.5
+7413,Deventer,189,82.8,84.7
+7414,Deventer,154,83.2,88.4
+7415,Deventer,302,83.3,89.1
+7416,Deventer,99,81.4,69.2
+7417,Deventer,124,80.5,58.5
+7418,Deventer,56,78.2,35.5
+7419,Deventer,63,80.4,57.3
+7421,Deventer,130,80.0,52.8
+7422,Deventer,67,80.1,53.9
+7423,Deventer,152,82.1,77.4
+7424,Deventer,107,81.7,72.7
+7425,Deventer,169,81.5,70.4
+7429,Deventer,29,82.0,76.2
+7431,Deventer,146,82.5,81.8
+7433,Deventer,163,82.1,77.4
+7434,Deventer,50,75.4,16.6
+7435,Deventer,18,73.1,6.6
+7437,Deventer,185,76.4,22.5
+7439,Voorst,16,81.4,69.2
+7441,Hellendoorn,148,80.1,53.9
+7442,Hellendoorn,308,78.3,36.3
+7443,Hellendoorn,234,78.4,37.1
+7447,Hellendoorn,189,77.9,33.1
+7448,Hellendoorn,63,74.3,11.1
+7451,Rijssen-Holten,311,77.3,28.6
+7461,Rijssen-Holten,249,79.7,49.5
+7462,Rijssen-Holten,325,78.3,36.3
+7463,Rijssen-Holten,83,74.9,14.0
+7466,Wierden,18,76.3,21.9
+7467,Wierden,19,76.8,25.1
+7468,Wierden,197,77.1,27.2
+7471,Hof van Twente,319,77.1,27.2
+7472,Hof van Twente,12,74.6,12.5
+7475,Hof van Twente,222,74.0,9.8
+7478,Hof van Twente,100,76.4,22.5
+7481,Haaksbergen,310,75.9,19.4
+7482,Haaksbergen,307,74.9,14.0
+7483,Haaksbergen,65,75.1,15.0
+7491,Hof van Twente,228,81.1,65.6
+7495,Hof van Twente,95,76.3,21.9
+7496,Hof van Twente,61,75.7,18.2
+7497,Hof van Twente,47,75.0,14.5
+7511,Enschede,253,81.9,75.1
+7512,Enschede,175,79.8,50.6
+7513,Enschede,149,80.6,59.6
+7514,Enschede,145,82.6,82.8
+7521,Enschede,257,81.0,64.4
+7522,Enschede,206,83.4,89.9
+7523,Enschede,310,83.3,89.1
+7524,Enschede,119,81.1,65.6
+7525,Enschede,20,79.2,44.5
+7531,Enschede,254,81.7,72.7
+7532,Enschede,140,80.6,59.6
+7533,Enschede,124,80.6,59.6
+7534,Enschede,235,80.0,52.8
+7535,Enschede,101,82.0,76.2
+7541,Enschede,107,81.0,64.4
+7542,Enschede,255,80.6,59.6
+7543,Enschede,163,82.0,76.2
+7544,Enschede,321,80.0,52.8
+7545,Enschede,369,80.4,57.3
+7546,Enschede,228,80.4,57.3
+7547,Enschede,79,75.7,18.2
+7548,Enschede,119,77.4,29.3
+7551,Hengelo,162,82.6,82.8
+7552,Hengelo,323,82.9,85.7
+7553,Hengelo,304,81.1,65.6
+7554,Hengelo,80,76.4,22.5
+7555,Hengelo,297,82.7,83.8
+7556,Hengelo,327,81.6,71.6
+7557,Hengelo,313,82.1,77.4
+7558,Hengelo,296,80.9,63.2
+7559,Hengelo,250,80.6,59.6
+7561,Dinkelland,77,76.9,25.8
+7562,Oldenzaal,16,76.6,23.8
+7571,Oldenzaal,85,82.0,76.2
+7572,Oldenzaal,159,81.2,66.8
+7573,Oldenzaal,103,83.7,91.9
+7574,Oldenzaal,135,80.8,62.0
+7575,Oldenzaal,61,76.4,22.5
+7576,Oldenzaal,170,80.2,55.0
+7577,Oldenzaal,257,79.3,45.5
+7581,Losser,239,78.3,36.3
+7582,Losser,164,79.1,43.5
+7585,Losser,17,78.5,38.0
+7586,Losser,117,78.5,38.0
+7587,Losser,133,77.2,27.9
+7588,Losser,42,72.4,4.5
+7591,Dinkelland,293,73.2,6.9
+7595,Dinkelland,122,76.3,21.9
+7596,Dinkelland,93,75.4,16.6
+7597,Dinkelland,76,75.4,16.6
+7601,Almelo,197,81.2,66.8
+7602,Almelo,205,80.3,56.2
+7603,Almelo,184,80.8,62.0
+7604,Almelo,201,80.8,62.0
+7605,Almelo,86,81.2,66.8
+7606,Almelo,209,82.1,77.4
+7607,Almelo,316,82.3,79.6
+7608,Almelo,317,78.6,38.9
+7609,Almelo,283,81.2,66.8
+7611,Almelo,43,76.1,20.6
+7614,Tubbergen,13,81.6,71.6
+7615,Tubbergen,52,79.0,42.6
+7621,Borne,167,80.9,63.2
+7622,Borne,251,82.7,83.8
+7623,Borne,179,80.7,60.8
+7625,Borne,60,78.3,36.3
+7626,Borne,25,79.7,49.5
+7627,Almelo,80,77.3,28.6
+7631,Dinkelland,157,76.2,21.3
+7634,Dinkelland,31,71.5,2.6
+7635,Dinkelland,41,70.8,1.5
+7636,Dinkelland,35,73.0,6.2
+7637,Dinkelland,21,72.6,5.1
+7638,Dinkelland,15,71.4,2.4
+7641,Wierden,215,78.8,40.7
+7642,Wierden,205,80.4,57.3
+7645,Wierden,30,75.3,16.0
+7651,Tubbergen,194,76.3,21.9
+7661,Tubbergen,31,71.7,3.0
+7663,Tubbergen,15,70.6,1.3
+7664,Tubbergen,24,71.0,1.8
+7665,Tubbergen,127,75.8,18.8
+7666,Tubbergen,35,73.6,8.3
+7667,Tubbergen,46,72.9,5.9
+7671,Twenterand,314,76.9,25.8
+7672,Twenterand,31,78.2,35.5
+7676,Twenterand,110,74.9,14.0
+7678,Tubbergen,135,74.9,14.0
+7679,Tubbergen,46,71.3,2.3
+7681,Twenterand,250,75.3,16.0
+7683,Twenterand,158,76.0,20.0
+7685,Ommen,24,76.8,25.1
+7686,Twenterand,11,75.2,15.5
+7687,Hellendoorn,34,77.4,29.3
+7688,Hellendoorn,35,74.6,12.5
+7691,Hardenberg,84,75.8,18.8
+7692,Hardenberg,29,76.4,22.5
+7693,Hardenberg,41,75.0,14.5
+7694,Hardenberg,43,75.7,18.2
+7695,Hardenberg,33,74.2,10.6
+7696,Hardenberg,12,76.2,21.3
+7701,Hardenberg,337,73.9,9.4
+7702,Hardenberg,25,74.7,13.0
+7705,De Wolden,12,71.1,1.9
+7707,Hardenberg,127,72.5,4.8
+7711,Dalfsen,252,74.3,11.1
+7715,Staphorst,30,71.4,2.4
+7721,Dalfsen,208,79.3,45.5
+7722,Dalfsen,230,75.1,15.0
+7731,Ommen,329,77.1,27.2
+7732,Ommen,20,75.9,19.4
+7734,Ommen,11,73.2,6.9
+7735,Ommen,17,74.0,9.8
+7736,Ommen,10,76.3,21.9
+7737,Ommen,18,72.2,4.0
+7738,Ommen,19,72.6,5.1
+7739,Ommen,21,72.4,4.5
+7741,Coevorden,307,73.9,9.4
+7742,Coevorden,189,73.4,7.5
+7751,Coevorden,139,77.7,31.5
+7753,Coevorden,20,72.2,4.0
+7754,Coevorden,19,72.2,4.0
+7755,Coevorden,12,73.3,7.2
+7756,Coevorden,11,71.7,3.0
+7761,Emmen,152,75.5,17.1
+7764,Emmen,16,73.8,9.0
+7765,Emmen,45,72.8,5.6
+7766,Emmen,36,73.3,7.2
+7771,Hardenberg,150,78.7,39.8
+7772,Hardenberg,280,79.0,42.6
+7773,Hardenberg,82,76.6,23.8
+7775,Hardenberg,59,74.7,13.0
+7776,Hardenberg,95,76.5,23.1
+7777,Hardenberg,28,73.0,6.2
+7778,Hardenberg,14,76.5,23.1
+7781,Hardenberg,11,72.5,4.8
+7782,Hardenberg,57,73.5,7.9
+7783,Hardenberg,96,79.9,51.7
+7784,Hardenberg,29,76.3,21.9
+7787,Hardenberg,10,75.1,15.0
+7788,Hardenberg,12,74.0,9.8
+7791,Hardenberg,26,73.5,7.9
+7793,Hardenberg,18,77.1,27.2
+7794,Hardenberg,11,76.0,20.0
+7796,Hardenberg,16,76.9,25.8
+7797,Hardenberg,24,73.4,7.5
+7798,Hardenberg,17,77.1,27.2
+7811,Emmen,183,83.5,90.6
+7812,Emmen,256,79.6,48.5
+7813,Emmen,38,76.5,23.1
+7814,Emmen,64,78.1,34.6
+7815,Emmen,213,82.6,82.8
+7822,Emmen,90,84.2,94.6
+7823,Emmen,198,79.2,44.5
+7824,Emmen,241,80.2,55.0
+7825,Emmen,26,79.3,45.5
+7826,Emmen,77,77.6,30.8
+7827,Emmen,182,79.7,49.5
+7828,Emmen,47,73.1,6.6
+7831,Emmen,131,72.5,4.8
+7833,Emmen,165,75.0,14.5
+7841,Coevorden,85,78.5,38.0
+7843,Coevorden,28,76.2,21.3
+7844,Emmen,68,75.9,19.4
+7845,Coevorden,10,72.2,4.0
+7846,Coevorden,25,76.1,20.6
+7848,Coevorden,58,77.5,30.0
+7849,Coevorden,12,71.9,3.4
+7851,Coevorden,14,76.7,24.5
+7854,Coevorden,63,77.4,29.3
+7855,Coevorden,25,72.6,5.1
+7861,Coevorden,59,75.4,16.6
+7863,Coevorden,20,72.5,4.8
+7864,Coevorden,16,69.7,0.6
+7871,Borger-Odoorn,24,75.4,16.6
+7872,Borger-Odoorn,40,72.8,5.6
+7873,Borger-Odoorn,66,75.5,17.1
+7874,Borger-Odoorn,11,71.2,2.1
+7875,Borger-Odoorn,59,73.4,7.5
+7876,Borger-Odoorn,106,71.4,2.4
+7881,Emmen,258,73.5,7.9
+7884,Emmen,45,73.0,6.2
+7885,Emmen,46,75.4,16.6
+7887,Emmen,136,75.2,15.5
+7891,Emmen,330,74.8,13.5
+7892,Emmen,12,76.6,23.8
+7894,Emmen,85,75.1,15.0
+7895,Emmen,31,71.1,1.9
+7901,Hoogeveen,127,82.6,82.8
+7902,Hoogeveen,156,79.2,44.5
+7903,Hoogeveen,47,76.6,23.8
+7904,Hoogeveen,124,76.1,20.6
+7905,Hoogeveen,119,78.0,33.8
+7906,Hoogeveen,181,79.4,46.4
+7907,Hoogeveen,62,79.2,44.5
+7908,Hoogeveen,243,79.6,48.5
+7909,Hoogeveen,79,80.0,52.8
+7911,Hoogeveen,11,74.3,11.1
+7912,Hoogeveen,26,74.8,13.5
+7913,Hoogeveen,118,74.6,12.5
+7914,Hoogeveen,55,78.8,40.7
+7916,Hoogeveen,73,73.1,6.6
+7917,Coevorden,41,70.7,1.4
+7918,Hoogeveen,41,71.7,3.0
+7921,De Wolden,226,76.1,20.6
+7924,De Wolden,27,71.5,2.6
+7925,De Wolden,19,71.2,2.1
+7926,De Wolden,27,72.3,4.3
+7927,De Wolden,20,73.7,8.6
+7931,Hoogeveen,25,78.9,41.6
+7932,De Wolden,22,74.1,10.2
+7933,Hoogeveen,52,75.4,16.6
+7934,Hoogeveen,23,76.6,23.8
+7936,Hoogeveen,23,75.7,18.2
+7938,Midden-Drenthe,30,73.2,6.9
+7941,Meppel,214,83.1,87.5
+7942,Meppel,177,82.2,78.5
+7943,Meppel,189,81.2,66.8
+7944,Meppel,234,80.2,55.0
+7946,Steenwijkerland,49,75.8,18.8
+7948,Meppel,107,77.5,30.0
+7949,Meppel,11,74.3,11.1
+7951,Staphorst,274,76.2,21.3
+7954,Staphorst,81,74.0,9.8
+7955,Staphorst,44,74.1,10.2
+7957,De Wolden,92,75.8,18.8
+7958,De Wolden,84,74.6,12.5
+7961,De Wolden,113,77.7,31.5
+7963,De Wolden,124,75.2,15.5
+7964,De Wolden,19,72.5,4.8
+7971,Westerveld,117,76.9,25.8
+7973,Westerveld,32,75.9,19.4
+7975,Westerveld,54,73.4,7.5
+7981,Westerveld,104,73.4,7.5
+7983,Westerveld,30,71.9,3.4
+7984,Westerveld,11,71.2,2.1
+7986,Westerveld,15,71.2,2.1
+7991,Westerveld,127,72.7,5.4
+8011,Zwolle,285,83.1,87.5
+8012,Zwolle,172,82.3,79.6
+8013,Zwolle,68,81.3,68.0
+8014,Zwolle,302,79.7,49.5
+8015,Zwolle,90,79.0,42.6
+8016,Zwolle,182,80.9,63.2
+8017,Zwolle,195,81.3,68.0
+8019,Zwolle,70,80.5,58.5
+8021,Zwolle,163,82.6,82.8
+8022,Zwolle,165,81.4,69.2
+8023,Zwolle,160,81.8,73.9
+8024,Zwolle,129,80.3,56.2
+8025,Zwolle,18,81.5,70.4
+8026,Zwolle,35,75.9,19.4
+8028,Zwolle,31,72.2,4.0
+8031,Zwolle,276,79.7,49.5
+8032,Zwolle,272,80.7,60.8
+8033,Zwolle,83,81.7,72.7
+8034,Zwolle,26,78.7,39.8
+8035,Zwolle,22,72.5,4.8
+8041,Zwolle,19,77.9,33.1
+8042,Zwolle,132,80.4,57.3
+8043,Zwolle,347,79.2,44.5
+8044,Zwolle,77,77.0,26.5
+8051,Hattem,330,78.7,39.8
+8052,Hattem,49,78.9,41.6
+8055,Raalte,23,75.0,14.5
+8061,Zwartewaterland,235,74.4,11.5
+8064,Zwartewaterland,160,73.1,6.6
+8066,Steenwijkerland,17,73.5,7.9
+8071,Nunspeet,330,77.6,30.8
+8072,Nunspeet,229,77.0,26.5
+8075,Nunspeet,100,75.4,16.6
+8076,Nunspeet,24,71.8,3.2
+8077,Nunspeet,53,73.0,6.2
+8081,Elburg,339,74.6,12.5
+8082,Elburg,16,72.9,5.9
+8084,Elburg,202,77.2,27.9
+8085,Elburg,90,72.5,4.8
+8091,Oldebroek,319,76.0,20.0
+8094,Oldebroek,46,75.5,17.1
+8095,Oldebroek,34,74.4,11.5
+8096,Oldebroek,148,73.9,9.4
+8097,Oldebroek,56,71.7,3.0
+8101,Raalte,186,78.7,39.8
+8102,Raalte,230,77.1,27.2
+8103,Raalte,124,76.9,25.8
+8105,Raalte,76,74.2,10.6
+8106,Raalte,52,75.2,15.5
+8107,Raalte,41,74.4,11.5
+8111,Raalte,130,75.1,15.0
+8112,Raalte,43,73.0,6.2
+8121,Olst-Wijhe,252,78.2,35.5
+8124,Olst-Wijhe,50,75.5,17.1
+8131,Olst-Wijhe,226,76.1,20.6
+8141,Raalte,242,78.9,41.6
+8144,Raalte,15,74.8,13.5
+8146,Ommen,17,72.1,3.8
+8147,Ommen,11,74.5,12.0
+8148,Ommen,57,73.6,8.3
+8151,Dalfsen,44,76.0,20.0
+8152,Dalfsen,86,73.9,9.4
+8153,Dalfsen,10,72.6,5.1
+8154,Dalfsen,10,71.8,3.2
+8161,Epe,228,72.6,5.1
+8162,Epe,292,74.0,9.8
+8166,Epe,99,74.1,10.2
+8167,Epe,59,72.8,5.6
+8171,Epe,230,77.1,27.2
+8172,Epe,142,75.8,18.8
+8181,Heerde,327,73.5,7.9
+8191,Heerde,161,73.3,7.2
+8193,Heerde,11,73.8,9.0
+8194,Heerde,20,72.0,3.6
+8196,Olst-Wijhe,24,74.3,11.1
+8212,Lelystad,99,81.5,70.4
+8219,Lelystad,53,78.9,41.6
+8223,Lelystad,129,83.1,87.5
+8224,Lelystad,189,82.8,84.7
+8225,Lelystad,214,82.8,84.7
+8226,Lelystad,195,82.6,82.8
+8231,Lelystad,152,82.7,83.8
+8232,Lelystad,215,82.4,80.7
+8233,Lelystad,25,80.3,56.2
+8241,Lelystad,39,77.9,33.1
+8242,Lelystad,165,82.5,81.8
+8243,Lelystad,253,82.4,80.7
+8244,Lelystad,101,76.6,23.8
+8245,Lelystad,110,81.4,69.2
+8251,Dronten,344,77.4,29.3
+8252,Dronten,138,78.2,35.5
+8253,Dronten,188,76.8,25.1
+8254,Dronten,44,79.1,43.5
+8255,Dronten,164,76.1,20.6
+8256,Dronten,188,74.7,13.0
+8261,Kampen,186,82.5,81.8
+8262,Kampen,164,81.3,68.0
+8263,Kampen,49,76.0,20.0
+8264,Kampen,54,80.9,63.2
+8265,Kampen,323,81.6,71.6
+8266,Kampen,150,81.2,66.8
+8267,Kampen,21,75.7,18.2
+8269,Kampen,11,76.1,20.6
+8271,Kampen,253,79.9,51.7
+8274,Kampen,19,77.7,31.5
+8275,Kampen,14,77.0,26.5
+8276,Kampen,30,73.9,9.4
+8277,Kampen,20,77.7,31.5
+8278,Kampen,26,74.3,11.1
+8281,Zwartewaterland,265,71.2,2.1
+8301,Noordoostpolder,58,75.2,15.5
+8302,Noordoostpolder,275,75.9,19.4
+8303,Noordoostpolder,273,76.1,20.6
+8304,Noordoostpolder,114,74.5,12.0
+8305,Noordoostpolder,15,70.8,1.5
+8307,Noordoostpolder,111,73.0,6.2
+8308,Noordoostpolder,75,72.2,4.0
+8309,Noordoostpolder,74,73.7,8.6
+8311,Noordoostpolder,53,69.8,0.7
+8312,Noordoostpolder,71,70.4,1.1
+8313,Noordoostpolder,58,70.6,1.3
+8314,Noordoostpolder,50,69.4,0.5
+8315,Noordoostpolder,59,69.9,0.8
+8316,Noordoostpolder,147,72.8,5.6
+8317,Noordoostpolder,53,71.2,2.1
+8321,Urk,292,73.4,7.5
+8322,Urk,94,72.1,3.8
+8325,Steenwijkerland,144,74.5,12.0
+8326,Steenwijkerland,68,71.2,2.1
+8331,Steenwijkerland,327,81.6,71.6
+8332,Steenwijkerland,137,81.6,71.6
+8333,Steenwijkerland,19,80.5,58.5
+8334,Steenwijkerland,65,82.7,83.8
+8338,Steenwijkerland,28,74.7,13.0
+8341,Steenwijkerland,59,78.1,34.6
+8342,Steenwijkerland,10,73.8,9.0
+8343,Steenwijkerland,14,79.9,51.7
+8344,Steenwijkerland,11,77.3,28.6
+8346,Steenwijkerland,10,79.6,48.5
+8347,Steenwijkerland,22,77.3,28.6
+8351,Westerveld,27,72.5,4.8
+8355,Steenwijkerland,88,75.3,16.0
+8356,Steenwijkerland,56,74.3,11.1
+8371,Steenwijkerland,20,73.6,8.3
+8373,Steenwijkerland,12,69.8,0.7
+8374,Steenwijkerland,28,74.9,14.0
+8375,Steenwijkerland,95,74.3,11.1
+8376,Steenwijkerland,30,71.5,2.6
+8377,Steenwijkerland,12,71.9,3.4
+8378,Steenwijkerland,14,73.3,7.2
+8381,Westerveld,79,76.4,22.5
+8382,Westerveld,16,76.4,22.5
+8383,Westerveld,15,75.3,16.0
+8384,Westerveld,30,74.5,12.0
+8385,Westerveld,19,70.2,1.0
+8388,Weststellingwerf,18,72.5,4.8
+8389,Weststellingwerf,14,71.8,3.2
+8391,Weststellingwerf,140,74.8,13.5
+8392,Weststellingwerf,33,70.8,1.5
+8394,Weststellingwerf,10,71.7,3.0
+8395,Weststellingwerf,35,71.2,2.1
+8397,Weststellingwerf,26,73.2,6.9
+8398,Weststellingwerf,15,72.5,4.8
+8401,Opsterland,247,76.2,21.3
+8404,Opsterland,28,77.1,27.2
+8405,Opsterland,12,75.7,18.2
+8406,Opsterland,43,76.7,24.5
+8407,Opsterland,31,74.6,12.5
+8408,Opsterland,40,74.4,11.5
+8409,Opsterland,29,71.7,3.0
+8411,Heerenveen,117,74.7,13.0
+8412,Heerenveen,31,72.1,3.8
+8413,Heerenveen,28,75.2,15.5
+8414,Heerenveen,52,78.9,41.6
+8415,Heerenveen,15,74.5,12.0
+8421,Ooststellingwerf,47,75.7,18.2
+8422,Ooststellingwerf,11,70.6,1.3
+8423,Ooststellingwerf,35,72.6,5.1
+8424,Ooststellingwerf,23,70.9,1.7
+8425,Ooststellingwerf,10,70.5,1.2
+8426,Ooststellingwerf,151,73.5,7.9
+8427,Ooststellingwerf,12,69.7,0.6
+8428,Ooststellingwerf,15,71.2,2.1
+8431,Ooststellingwerf,293,71.5,2.6
+8432,Ooststellingwerf,21,70.2,1.0
+8433,Ooststellingwerf,90,75.2,15.5
+8434,Ooststellingwerf,26,70.5,1.2
+8435,Ooststellingwerf,65,72.2,4.0
+8437,Westerveld,10,70.9,1.7
+8438,Westerveld,11,69.5,0.5
+8441,Heerenveen,144,86.1,99.3
+8442,Heerenveen,211,84.2,94.6
+8443,Heerenveen,91,85.9,99.1
+8444,Heerenveen,15,82.7,83.8
+8445,Heerenveen,39,83.1,87.5
+8446,Heerenveen,220,83.2,88.4
+8447,Heerenveen,69,81.4,69.2
+8448,Heerenveen,147,82.1,77.4
+8449,Heerenveen,16,76.0,20.0
+8451,Heerenveen,45,82.9,85.7
+8453,Heerenveen,42,84.2,94.6
+8454,Heerenveen,25,77.6,30.8
+8455,Heerenveen,19,76.9,25.8
+8456,Heerenveen,34,78.8,40.7
+8457,Heerenveen,14,74.5,12.0
+8458,Heerenveen,24,78.1,34.6
+8459,Heerenveen,13,77.4,29.3
+8461,De Fryske Marren,21,78.6,38.9
+8463,De Fryske Marren,25,75.9,19.4
+8464,De Fryske Marren,34,77.1,27.2
+8465,De Fryske Marren,53,81.3,68.0
+8467,De Fryske Marren,18,73.0,6.2
+8468,Heerenveen,16,74.9,14.0
+8471,Weststellingwerf,368,76.3,21.9
+8472,Weststellingwerf,51,77.5,30.0
+8474,Weststellingwerf,37,74.0,9.8
+8475,Weststellingwerf,14,71.9,3.4
+8476,Weststellingwerf,11,74.1,10.2
+8477,Weststellingwerf,12,74.9,14.0
+8482,Weststellingwerf,10,71.6,2.8
+8483,Weststellingwerf,14,72.1,3.8
+8484,Weststellingwerf,11,69.3,0.5
+8485,Weststellingwerf,15,71.0,1.8
+8486,Weststellingwerf,11,71.3,2.3
+8491,Heerenveen,129,78.3,36.3
+8493,De Fryske Marren,43,68.9,0.3
+8494,Heerenveen,28,77.7,31.5
+8495,Heerenveen,68,73.7,8.6
+8501,De Fryske Marren,332,78.6,38.9
+8502,De Fryske Marren,67,76.4,22.5
+8506,De Fryske Marren,18,75.4,16.6
+8507,De Fryske Marren,12,73.9,9.4
+8508,De Fryske Marren,19,74.9,14.0
+8511,De Fryske Marren,11,70.7,1.4
+8512,De Fryske Marren,11,74.6,12.5
+8517,De Fryske Marren,22,73.5,7.9
+8521,De Fryske Marren,115,73.3,7.2
+8522,De Fryske Marren,15,70.2,1.0
+8523,De Fryske Marren,19,71.4,2.4
+8525,De Fryske Marren,43,72.8,5.6
+8526,De Fryske Marren,14,69.8,0.7
+8531,De Fryske Marren,301,71.8,3.2
+8532,De Fryske Marren,42,69.7,0.6
+8536,De Fryske Marren,30,71.4,2.4
+8537,De Fryske Marren,10,73.0,6.2
+8538,De Fryske Marren,25,70.9,1.7
+8539,De Fryske Marren,27,75.5,17.1
+8542,De Fryske Marren,11,70.9,1.7
+8551,Sśdwest-Frysl‰n,68,71.7,3.0
+8556,De Fryske Marren,34,74.4,11.5
+8561,De Fryske Marren,130,75.2,15.5
+8563,De Fryske Marren,21,72.2,4.0
+8565,De Fryske Marren,18,71.9,3.4
+8566,De Fryske Marren,18,71.1,1.9
+8567,De Fryske Marren,54,72.2,4.0
+8571,De Fryske Marren,22,73.5,7.9
+8572,De Fryske Marren,11,71.7,3.0
+8574,De Fryske Marren,45,74.1,10.2
+8581,De Fryske Marren,12,70.2,1.0
+8582,De Fryske Marren,10,70.9,1.7
+8584,Sśdwest-Frysl‰n,24,71.3,2.3
+8601,Sśdwest-Frysl‰n,169,81.3,68.0
+8602,Sśdwest-Frysl‰n,119,81.0,64.4
+8603,Sśdwest-Frysl‰n,136,82.2,78.5
+8604,Sśdwest-Frysl‰n,133,79.3,45.5
+8605,Sśdwest-Frysl‰n,67,80.5,58.5
+8606,Sśdwest-Frysl‰n,113,78.8,40.7
+8607,Sśdwest-Frysl‰n,131,77.1,27.2
+8608,Sśdwest-Frysl‰n,135,78.0,33.8
+8611,Sśdwest-Frysl‰n,13,69.6,0.6
+8614,Sśdwest-Frysl‰n,31,73.0,6.2
+8615,Sśdwest-Frysl‰n,18,72.9,5.9
+8618,Sśdwest-Frysl‰n,15,77.6,30.8
+8621,Sśdwest-Frysl‰n,70,75.3,16.0
+8622,Sśdwest-Frysl‰n,16,74.6,12.5
+8624,Sśdwest-Frysl‰n,16,74.3,11.1
+8625,Sśdwest-Frysl‰n,29,75.5,17.1
+8628,Sśdwest-Frysl‰n,11,76.6,23.8
+8629,Sśdwest-Frysl‰n,49,76.5,23.1
+8633,Sśdwest-Frysl‰n,24,79.5,47.5
+8635,Sśdwest-Frysl‰n,25,75.4,16.6
+8637,Sśdwest-Frysl‰n,12,73.8,9.0
+8647,Sśdwest-Frysl‰n,13,74.8,13.5
+8651,Sśdwest-Frysl‰n,92,79.8,50.6
+8701,Sśdwest-Frysl‰n,283,75.5,17.1
+8702,Sśdwest-Frysl‰n,46,74.8,13.5
+8711,Sśdwest-Frysl‰n,163,76.9,25.8
+8713,Sśdwest-Frysl‰n,50,74.8,13.5
+8715,Sśdwest-Frysl‰n,42,73.2,6.9
+8721,Sśdwest-Frysl‰n,31,74.0,9.8
+8722,Sśdwest-Frysl‰n,15,73.4,7.5
+8723,Sśdwest-Frysl‰n,96,76.1,20.6
+8724,Sśdwest-Frysl‰n,12,70.9,1.7
+8731,Sśdwest-Frysl‰n,77,75.1,15.0
+8732,Sśdwest-Frysl‰n,12,71.4,2.4
+8734,Sśdwest-Frysl‰n,38,74.9,14.0
+8735,Sśdwest-Frysl‰n,14,73.2,6.9
+8742,Sśdwest-Frysl‰n,14,72.2,4.0
+8747,Sśdwest-Frysl‰n,13,69.7,0.6
+8748,Sśdwest-Frysl‰n,84,73.7,8.6
+8749,Sśdwest-Frysl‰n,33,70.2,1.0
+8751,Sśdwest-Frysl‰n,13,69.9,0.8
+8754,Sśdwest-Frysl‰n,146,71.8,3.2
+8759,Sśdwest-Frysl‰n,18,70.1,0.9
+8761,Sśdwest-Frysl‰n,10,71.8,3.2
+8763,Sśdwest-Frysl‰n,17,72.8,5.6
+8765,Sśdwest-Frysl‰n,17,72.3,4.3
+8771,Sśdwest-Frysl‰n,38,75.4,16.6
+8773,Sśdwest-Frysl‰n,10,77.1,27.2
+8801,Waadhoeke,238,78.0,33.8
+8802,Waadhoeke,166,77.5,30.0
+8804,Waadhoeke,43,76.0,20.0
+8805,Waadhoeke,12,75.1,15.0
+8806,Waadhoeke,23,72.6,5.1
+8807,Waadhoeke,12,75.0,14.5
+8808,Waadhoeke,15,75.2,15.5
+8811,Waadhoeke,16,72.9,5.9
+8821,Sśdwest-Frysl‰n,26,72.6,5.1
+8822,Sśdwest-Frysl‰n,35,71.3,2.3
+8823,Sśdwest-Frysl‰n,16,69.7,0.6
+8831,Waadhoeke,39,77.2,27.9
+8834,Leeuwarden,12,75.9,19.4
+8835,Leeuwarden,20,75.5,17.1
+8842,Waadhoeke,21,74.3,11.1
+8851,Waadhoeke,52,74.0,9.8
+8854,Waadhoeke,24,71.5,2.6
+8855,Waadhoeke,57,73.0,6.2
+8856,Waadhoeke,11,72.7,5.4
+8857,Harlingen,23,73.3,7.2
+8861,Harlingen,253,77.1,27.2
+8862,Harlingen,220,77.3,28.6
+8872,Harlingen,21,75.0,14.5
+8881,Terschelling,89,75.0,14.5
+8891,Terschelling,34,74.8,13.5
+8894,Terschelling,19,72.8,5.6
+8896,Terschelling,24,70.7,1.4
+8899,Vlieland,47,80.3,56.2
+8911,Leeuwarden,203,83.1,87.5
+8912,Leeuwarden,13,77.9,33.1
+8913,Leeuwarden,112,82.5,81.8
+8914,Leeuwarden,17,80.5,58.5
+8915,Leeuwarden,156,80.1,53.9
+8916,Leeuwarden,110,81.8,73.9
+8917,Leeuwarden,102,84.9,97.2
+8918,Leeuwarden,171,82.1,77.4
+8919,Leeuwarden,18,82.4,80.7
+8921,Leeuwarden,274,81.8,73.9
+8922,Leeuwarden,114,81.8,73.9
+8923,Leeuwarden,75,81.5,70.4
+8924,Leeuwarden,121,81.2,66.8
+8925,Leeuwarden,125,81.7,72.7
+8926,Leeuwarden,114,81.1,65.6
+8927,Leeuwarden,18,80.0,52.8
+8931,Leeuwarden,112,82.7,83.8
+8932,Leeuwarden,234,81.2,66.8
+8933,Leeuwarden,112,80.8,62.0
+8934,Leeuwarden,57,82.6,82.8
+8935,Leeuwarden,187,82.2,78.5
+8936,Leeuwarden,20,80.7,60.8
+8937,Leeuwarden,25,79.1,43.5
+8938,Leeuwarden,31,76.7,24.5
+8939,Leeuwarden,81,78.4,37.1
+8941,Leeuwarden,55,79.5,47.5
+9001,Leeuwarden,226,77.6,30.8
+9003,Leeuwarden,47,72.7,5.4
+9005,Leeuwarden,78,78.6,38.9
+9008,Leeuwarden,40,74.8,13.5
+9011,Leeuwarden,52,74.7,13.0
+9012,Sśdwest-Frysl‰n,26,75.9,19.4
+9013,Sśdwest-Frysl‰n,10,73.7,8.6
+9014,Sśdwest-Frysl‰n,12,72.9,5.9
+9021,Sśdwest-Frysl‰n,17,75.0,14.5
+9022,Leeuwarden,46,76.8,25.1
+9023,Leeuwarden,20,75.1,15.0
+9024,Leeuwarden,20,77.1,27.2
+9027,Leeuwarden,13,75.7,18.2
+9031,Waadhoeke,16,78.6,38.9
+9033,Waadhoeke,38,80.1,53.9
+9034,Waadhoeke,41,80.6,59.6
+9035,Waadhoeke,109,79.1,43.5
+9036,Waadhoeke,110,76.1,20.6
+9038,Waadhoeke,10,78.5,38.0
+9041,Waadhoeke,95,76.0,20.0
+9044,Waadhoeke,34,76.0,20.0
+9045,Waadhoeke,30,79.8,50.6
+9047,Waadhoeke,66,73.4,7.5
+9051,Leeuwarden,249,76.8,25.1
+9054,Leeuwarden,21,74.0,9.8
+9055,Leeuwarden,30,78.4,37.1
+9056,Leeuwarden,21,79.1,43.5
+9057,Leeuwarden,17,79.9,51.7
+9061,Tytsjerksteradiel,70,77.3,28.6
+9062,Tytsjerksteradiel,56,80.0,52.8
+9063,Tytsjerksteradiel,21,76.9,25.8
+9064,Tytsjerksteradiel,21,75.0,14.5
+9067,Dantumadiel,11,74.6,12.5
+9071,Leeuwarden,14,73.9,9.4
+9072,Waadhoeke,12,68.1,0.2
+9073,Noardeast-Frysl‰n,59,71.1,1.9
+9074,Noardeast-Frysl‰n,97,73.4,7.5
+9076,Waadhoeke,145,74.9,14.0
+9077,Waadhoeke,29,74.2,10.6
+9078,Waadhoeke,38,73.6,8.3
+9079,Waadhoeke,70,73.3,7.2
+9081,Leeuwarden,14,80.2,55.0
+9084,Leeuwarden,70,80.8,62.0
+9086,Leeuwarden,16,79.7,49.5
+9088,Leeuwarden,42,76.1,20.6
+9089,Leeuwarden,23,77.3,28.6
+9101,Noardeast-Frysl‰n,328,75.6,17.7
+9102,Noardeast-Frysl‰n,25,76.5,23.1
+9103,Noardeast-Frysl‰n,65,75.4,16.6
+9104,Dantumadiel,148,76.1,20.6
+9105,Dantumadiel,39,72.9,5.9
+9108,Dantumadiel,40,73.8,9.0
+9111,Noardeast-Frysl‰n,22,74.2,10.6
+9112,Noardeast-Frysl‰n,19,74.6,12.5
+9113,Dantumadiel,26,75.4,16.6
+9114,Dantumadiel,27,73.6,8.3
+9123,Noardeast-Frysl‰n,25,78.5,38.0
+9131,Noardeast-Frysl‰n,40,72.7,5.4
+9132,Noardeast-Frysl‰n,24,70.7,1.4
+9133,Noardeast-Frysl‰n,58,73.6,8.3
+9134,Noardeast-Frysl‰n,22,72.3,4.3
+9135,Noardeast-Frysl‰n,18,72.8,5.6
+9136,Noardeast-Frysl‰n,15,72.4,4.5
+9137,Noardeast-Frysl‰n,29,72.3,4.3
+9138,Noardeast-Frysl‰n,16,74.3,11.1
+9141,Noardeast-Frysl‰n,21,72.4,4.5
+9142,Noardeast-Frysl‰n,13,73.1,6.6
+9143,Noardeast-Frysl‰n,22,71.4,2.4
+9144,Noardeast-Frysl‰n,12,72.4,4.5
+9145,Noardeast-Frysl‰n,50,74.7,13.0
+9147,Noardeast-Frysl‰n,20,73.0,6.2
+9151,Noardeast-Frysl‰n,71,75.1,15.0
+9153,Noardeast-Frysl‰n,10,70.8,1.5
+9156,Noardeast-Frysl‰n,10,73.5,7.9
+9161,Ameland,85,72.8,5.6
+9162,Ameland,46,72.2,4.0
+9163,Ameland,86,76.1,20.6
+9164,Ameland,59,71.5,2.6
+9166,Schiermonnikoog,92,75.8,18.8
+9171,Noardeast-Frysl‰n,35,71.9,3.4
+9172,Noardeast-Frysl‰n,73,72.8,5.6
+9173,Noardeast-Frysl‰n,10,70.5,1.2
+9178,Noardeast-Frysl‰n,13,70.4,1.1
+9201,Smallingerland,230,78.4,37.1
+9202,Smallingerland,248,78.4,37.1
+9203,Smallingerland,305,79.2,44.5
+9204,Smallingerland,163,78.3,36.3
+9205,Smallingerland,81,76.4,22.5
+9206,Smallingerland,14,72.6,5.1
+9207,Smallingerland,106,78.7,39.8
+9212,Smallingerland,38,76.3,21.9
+9213,Smallingerland,18,73.9,9.4
+9216,Smallingerland,47,74.7,13.0
+9217,Smallingerland,13,74.0,9.8
+9218,Smallingerland,46,76.8,25.1
+9219,Smallingerland,10,73.6,8.3
+9221,Smallingerland,37,76.3,21.9
+9222,Smallingerland,37,73.9,9.4
+9223,Smallingerland,28,75.1,15.0
+9231,Achtkarspelen,183,74.0,9.8
+9233,Achtkarspelen,44,73.9,9.4
+9241,Opsterland,62,73.2,6.9
+9243,Opsterland,33,75.8,18.8
+9244,Opsterland,102,79.0,42.6
+9245,Opsterland,34,73.8,9.0
+9247,Opsterland,110,78.4,37.1
+9248,Opsterland,25,73.2,6.9
+9249,Opsterland,23,74.0,9.8
+9251,Tytsjerksteradiel,241,73.6,8.3
+9254,Tytsjerksteradiel,134,78.8,40.7
+9255,Tytsjerksteradiel,49,77.2,27.9
+9256,Tytsjerksteradiel,20,77.3,28.6
+9257,Tytsjerksteradiel,61,75.1,15.0
+9258,Tytsjerksteradiel,28,72.0,3.6
+9261,Tytsjerksteradiel,49,74.9,14.0
+9262,Tytsjerksteradiel,47,73.1,6.6
+9263,Tytsjerksteradiel,51,74.2,10.6
+9264,Tytsjerksteradiel,18,73.6,8.3
+9265,Tytsjerksteradiel,19,72.0,3.6
+9269,Dantumadiel,117,76.6,23.8
+9271,Dantumadiel,139,76.2,21.3
+9281,Achtkarspelen,113,73.9,9.4
+9283,Achtkarspelen,43,71.2,2.1
+9284,Achtkarspelen,43,71.7,3.0
+9285,Achtkarspelen,186,77.1,27.2
+9286,Achtkarspelen,34,74.0,9.8
+9287,Achtkarspelen,58,74.6,12.5
+9288,Achtkarspelen,76,72.1,3.8
+9289,Achtkarspelen,53,73.8,9.0
+9291,Noardeast-Frysl‰n,178,76.7,24.5
+9293,Noardeast-Frysl‰n,18,71.6,2.8
+9294,Noardeast-Frysl‰n,27,74.8,13.5
+9295,Noardeast-Frysl‰n,25,73.6,8.3
+9298,Noardeast-Frysl‰n,88,74.3,11.1
+9299,Noardeast-Frysl‰n,17,76.3,21.9
+9301,Noordenveld,357,75.6,17.7
+9302,Noordenveld,81,74.9,14.0
+9304,Noordenveld,13,73.9,9.4
+9311,Noordenveld,46,74.3,11.1
+9312,Noordenveld,38,77.6,30.8
+9315,Noordenveld,14,74.3,11.1
+9321,Noordenveld,192,76.6,23.8
+9331,Noordenveld,194,77.3,28.6
+9333,Noordenveld,12,73.9,9.4
+9337,Noordenveld,11,75.4,16.6
+9341,Noordenveld,51,73.0,6.2
+9342,Noordenveld,23,71.0,1.8
+9351,Westerkwartier,336,75.0,14.5
+9354,Westerkwartier,90,73.4,7.5
+9355,Westerkwartier,13,72.6,5.1
+9356,Westerkwartier,125,73.6,8.3
+9361,Westerkwartier,11,71.3,2.3
+9362,Westerkwartier,11,70.7,1.4
+9363,Westerkwartier,198,73.4,7.5
+9364,Westerkwartier,25,71.7,3.0
+9365,Westerkwartier,25,70.9,1.7
+9367,Westerkwartier,56,72.6,5.1
+9401,Assen,271,83.2,88.4
+9402,Assen,256,81.8,73.9
+9403,Assen,293,80.6,59.6
+9404,Assen,205,82.9,85.7
+9405,Assen,163,80.8,62.0
+9406,Assen,267,81.4,69.2
+9407,Assen,160,81.1,65.6
+9408,Assen,168,77.2,27.9
+9409,Assen,10,78.2,35.5
+9411,Midden-Drenthe,261,75.5,17.1
+9412,Midden-Drenthe,24,75.0,14.5
+9413,Midden-Drenthe,44,75.1,15.0
+9414,Midden-Drenthe,48,72.9,5.9
+9415,Midden-Drenthe,39,70.3,1.0
+9418,Midden-Drenthe,42,72.1,3.8
+9419,Midden-Drenthe,10,72.9,5.9
+9421,Midden-Drenthe,87,74.5,12.0
+9422,Midden-Drenthe,154,74.2,10.6
+9423,Midden-Drenthe,44,70.2,1.0
+9431,Midden-Drenthe,174,74.7,13.0
+9433,Midden-Drenthe,28,70.6,1.3
+9436,Midden-Drenthe,10,72.1,3.8
+9439,Midden-Drenthe,22,70.6,1.3
+9441,Midden-Drenthe,17,71.9,3.4
+9442,Midden-Drenthe,18,70.7,1.4
+9443,Aa en Hunze,11,69.8,0.7
+9444,Aa en Hunze,29,72.9,5.9
+9449,Aa en Hunze,17,76.1,20.6
+9451,Aa en Hunze,140,80.2,55.0
+9454,Aa en Hunze,12,76.9,25.8
+9461,Aa en Hunze,197,75.9,19.4
+9462,Aa en Hunze,68,74.7,13.0
+9463,Aa en Hunze,53,72.5,4.8
+9465,Aa en Hunze,10,71.5,2.6
+9466,Aa en Hunze,14,74.8,13.5
+9467,Aa en Hunze,19,73.8,9.0
+9468,Aa en Hunze,111,74.1,10.2
+9469,Aa en Hunze,23,73.4,7.5
+9471,Tynaarlo,206,76.7,24.5
+9472,Tynaarlo,100,72.9,5.9
+9473,Tynaarlo,19,73.7,8.6
+9474,Tynaarlo,14,71.2,2.1
+9475,Tynaarlo,24,74.7,13.0
+9479,Groningen,29,74.8,13.5
+9481,Tynaarlo,137,77.2,27.9
+9482,Tynaarlo,84,71.8,3.2
+9483,Tynaarlo,23,73.6,8.3
+9491,Tynaarlo,35,77.7,31.5
+9494,Tynaarlo,38,73.9,9.4
+9496,Tynaarlo,13,73.3,7.2
+9497,Tynaarlo,23,71.9,3.4
+9501,Stadskanaal,307,77.8,32.3
+9502,Stadskanaal,200,76.0,20.0
+9503,Stadskanaal,117,77.3,28.6
+9511,Aa en Hunze,31,71.6,2.8
+9514,Aa en Hunze,60,76.4,22.5
+9515,Aa en Hunze,16,75.5,17.1
+9521,Borger-Odoorn,129,76.9,25.8
+9523,Borger-Odoorn,11,73.9,9.4
+9524,Borger-Odoorn,12,71.7,3.0
+9528,Borger-Odoorn,27,71.2,2.1
+9531,Borger-Odoorn,158,73.4,7.5
+9533,Borger-Odoorn,18,74.2,10.6
+9536,Borger-Odoorn,17,71.5,2.6
+9541,Westerwolde,140,70.5,1.2
+9545,Westerwolde,43,70.0,0.8
+9551,Westerwolde,103,71.4,2.4
+9561,Westerwolde,264,72.3,4.3
+9563,Westerwolde,35,70.2,1.0
+9566,Westerwolde,20,69.0,0.4
+9571,Borger-Odoorn,62,71.1,1.9
+9581,Stadskanaal,195,72.9,5.9
+9584,Stadskanaal,39,71.5,2.6
+9591,Stadskanaal,99,73.5,7.9
+9601,Midden-Groningen,194,78.5,38.0
+9602,Midden-Groningen,284,78.8,40.7
+9603,Midden-Groningen,78,78.8,40.7
+9605,Midden-Groningen,21,72.6,5.1
+9606,Midden-Groningen,35,76.5,23.1
+9607,Midden-Groningen,34,76.6,23.8
+9608,Midden-Groningen,23,76.0,20.0
+9611,Midden-Groningen,203,77.8,32.3
+9613,Groningen,66,75.6,17.7
+9614,Groningen,10,75.9,19.4
+9615,Midden-Groningen,32,75.6,17.7
+9616,Midden-Groningen,11,74.9,14.0
+9617,Midden-Groningen,62,74.1,10.2
+9619,Midden-Groningen,23,74.3,11.1
+9621,Midden-Groningen,71,75.0,14.5
+9625,Midden-Groningen,19,71.5,2.6
+9626,Midden-Groningen,45,73.9,9.4
+9627,Midden-Groningen,18,71.9,3.4
+9628,Midden-Groningen,100,73.8,9.0
+9631,Veendam,10,73.1,6.6
+9635,Midden-Groningen,67,72.3,4.3
+9636,Midden-Groningen,111,76.9,25.8
+9641,Veendam,209,78.3,36.3
+9642,Veendam,213,78.0,33.8
+9644,Veendam,49,71.8,3.2
+9645,Veendam,145,76.4,22.5
+9646,Veendam,69,76.5,23.1
+9648,Veendam,165,75.6,17.7
+9649,Midden-Groningen,149,77.9,33.1
+9651,Midden-Groningen,54,74.3,11.1
+9658,Aa en Hunze,11,70.7,1.4
+9661,Stadskanaal,38,70.3,1.0
+9663,Pekela,164,73.8,9.0
+9665,Pekela,251,73.9,9.4
+9671,Oldambt,168,78.8,40.7
+9672,Oldambt,41,77.1,27.2
+9673,Oldambt,91,79.8,50.6
+9674,Oldambt,93,76.5,23.1
+9675,Oldambt,194,77.6,30.8
+9677,Oldambt,35,78.8,40.7
+9678,Oldambt,45,74.7,13.0
+9679,Oldambt,164,78.5,38.0
+9681,Oldambt,73,74.8,13.5
+9682,Oldambt,64,74.4,11.5
+9684,Oldambt,97,74.6,12.5
+9685,Oldambt,37,70.2,1.0
+9686,Oldambt,84,74.1,10.2
+9687,Oldambt,14,72.0,3.6
+9688,Oldambt,22,70.7,1.4
+9693,Oldambt,71,76.6,23.8
+9695,Westerwolde,124,72.4,4.5
+9696,Westerwolde,16,71.5,2.6
+9697,Westerwolde,92,76.9,25.8
+9698,Westerwolde,53,74.2,10.6
+9699,Westerwolde,44,69.0,0.4
+9711,Groningen,287,83.9,93.1
+9712,Groningen,301,83.7,91.9
+9713,Groningen,331,81.7,72.7
+9714,Groningen,133,82.2,78.5
+9715,Groningen,236,82.0,76.2
+9716,Groningen,132,81.7,72.7
+9717,Groningen,174,82.9,85.7
+9718,Groningen,269,81.6,71.6
+9721,Groningen,337,83.0,86.6
+9722,Groningen,263,83.7,91.9
+9723,Groningen,81,80.1,53.9
+9724,Groningen,167,82.3,79.6
+9725,Groningen,156,81.2,66.8
+9726,Groningen,114,81.6,71.6
+9727,Groningen,128,81.0,64.4
+9728,Groningen,267,81.2,66.8
+9731,Groningen,180,79.7,49.5
+9732,Groningen,122,79.0,42.6
+9733,Groningen,107,81.4,69.2
+9734,Groningen,56,80.2,55.0
+9736,Groningen,170,80.4,57.3
+9737,Groningen,168,81.3,68.0
+9738,Groningen,13,78.2,35.5
+9741,Groningen,183,82.8,84.7
+9742,Groningen,255,81.4,69.2
+9743,Groningen,282,81.2,66.8
+9744,Groningen,164,78.4,37.1
+9745,Groningen,82,79.6,48.5
+9746,Groningen,100,80.0,52.8
+9751,Groningen,234,84.4,95.5
+9752,Groningen,209,83.7,91.9
+9753,Groningen,146,83.3,89.1
+9755,Groningen,37,77.6,30.8
+9756,Groningen,54,77.1,27.2
+9761,Tynaarlo,189,77.3,28.6
+9765,Tynaarlo,129,78.4,37.1
+9766,Tynaarlo,51,78.5,38.0
+9771,Het Hogeland,45,81.0,64.4
+9774,Het Hogeland,29,77.2,27.9
+9781,Het Hogeland,262,78.8,40.7
+9784,Het Hogeland,12,76.6,23.8
+9785,Het Hogeland,37,79.4,46.4
+9791,Groningen,128,75.3,16.0
+9792,Groningen,38,71.1,1.9
+9795,Groningen,15,70.7,1.4
+9796,Groningen,12,73.9,9.4
+9797,Groningen,23,73.3,7.2
+9798,Groningen,19,77.2,27.9
+9801,Westerkwartier,240,79.1,43.5
+9804,Westerkwartier,53,74.6,12.5
+9811,Westerkwartier,11,74.0,9.8
+9821,Westerkwartier,36,73.5,7.9
+9822,Westerkwartier,47,74.5,12.0
+9824,Westerkwartier,19,70.8,1.5
+9825,Westerkwartier,10,70.3,1.0
+9828,Westerkwartier,23,73.4,7.5
+9831,Westerkwartier,73,78.0,33.8
+9832,Westerkwartier,13,74.0,9.8
+9833,Westerkwartier,12,73.9,9.4
+9842,Westerkwartier,22,72.7,5.4
+9843,Westerkwartier,99,75.6,17.7
+9844,Westerkwartier,10,71.5,2.6
+9845,Westerkwartier,13,72.1,3.8
+9851,Noardeast-Frysl‰n,32,72.4,4.5
+9852,Noardeast-Frysl‰n,10,70.5,1.2
+9853,Noardeast-Frysl‰n,29,72.1,3.8
+9861,Westerkwartier,114,75.6,17.7
+9862,Westerkwartier,21,72.9,5.9
+9863,Westerkwartier,34,71.6,2.8
+9864,Westerkwartier,23,72.8,5.6
+9865,Westerkwartier,78,72.6,5.1
+9866,Westerkwartier,33,73.1,6.6
+9873,Achtkarspelen,36,71.3,2.3
+9881,Westerkwartier,15,70.6,1.3
+9882,Westerkwartier,11,71.4,2.4
+9883,Westerkwartier,49,76.6,23.8
+9884,Westerkwartier,16,70.7,1.4
+9891,Westerkwartier,33,73.9,9.4
+9892,Westerkwartier,17,72.9,5.9
+9893,Westerkwartier,19,74.3,11.1
+9901,Eemsdelta,151,77.6,30.8
+9902,Eemsdelta,167,77.3,28.6
+9903,Eemsdelta,60,77.9,33.1
+9905,Eemsdelta,39,76.6,23.8
+9906,Eemsdelta,24,71.8,3.2
+9908,Eemsdelta,17,72.2,4.0
+9909,Eemsdelta,55,74.0,9.8
+9912,Eemsdelta,15,72.7,5.4
+9913,Eemsdelta,11,74.2,10.6
+9914,Eemsdelta,25,72.5,4.8
+9915,Eemsdelta,33,71.4,2.4
+9917,Eemsdelta,25,73.5,7.9
+9918,Eemsdelta,25,72.4,4.5
+9919,Eemsdelta,97,77.4,29.3
+9921,Eemsdelta,46,73.4,7.5
+9922,Eemsdelta,21,72.2,4.0
+9923,Eemsdelta,13,71.8,3.2
+9931,Eemsdelta,72,78.7,39.8
+9932,Eemsdelta,120,75.8,18.8
+9933,Eemsdelta,149,78.8,40.7
+9934,Eemsdelta,189,78.4,37.1
+9936,Eemsdelta,82,77.2,27.9
+9937,Eemsdelta,26,72.8,5.6
+9939,Midden-Groningen,11,70.8,1.5
+9943,Oldambt,15,73.2,6.9
+9944,Oldambt,57,71.6,2.8
+9945,Eemsdelta,70,74.7,13.0
+9946,Eemsdelta,40,75.0,14.5
+9947,Eemsdelta,15,71.7,3.0
+9948,Eemsdelta,16,72.0,3.6
+9951,Het Hogeland,215,78.7,39.8
+9953,Het Hogeland,62,77.2,27.9
+9955,Het Hogeland,16,76.3,21.9
+9956,Het Hogeland,21,73.9,9.4
+9959,Het Hogeland,24,74.7,13.0
+9961,Het Hogeland,12,72.3,4.3
+9963,Het Hogeland,15,72.0,3.6
+9964,Het Hogeland,27,72.6,5.1
+9965,Het Hogeland,66,73.6,8.3
+9966,Het Hogeland,11,71.4,2.4
+9967,Het Hogeland,61,76.2,21.3
+9968,Het Hogeland,26,70.5,1.2
+9969,Het Hogeland,16,72.1,3.8
+9971,Het Hogeland,61,73.9,9.4
+9973,Het Hogeland,13,71.5,2.6
+9974,Het Hogeland,55,74.7,13.0
+9975,Het Hogeland,10,70.1,0.9
+9976,Het Hogeland,17,73.2,6.9
+9977,Het Hogeland,47,72.6,5.1
+9978,Het Hogeland,10,69.8,0.7
+9981,Het Hogeland,174,75.9,19.4
+9982,Het Hogeland,110,73.2,6.9
+9983,Het Hogeland,40,73.3,7.2
+9984,Het Hogeland,14,70.2,1.0
+9987,Eemsdelta,12,70.5,1.2
+9988,Het Hogeland,49,75.6,17.7
+9989,Het Hogeland,88,75.9,19.4
+9991,Eemsdelta,77,78.1,34.6
+9995,Het Hogeland,23,73.5,7.9
+9997,Het Hogeland,19,72.9,5.9

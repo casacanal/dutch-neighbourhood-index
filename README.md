@@ -22,7 +22,9 @@ configs:
 
 # Dutch Neighbourhood Index 2026
 
-Liveability scores for **326 Dutch municipalities** and **3,638 four-digit postcode areas (PC4)**, built from **456,151 scored six-character postcodes (PC6)** using official Dutch open data.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25799082.svg)](https://doi.org/10.5281/zenodo.25799082)
+
+Liveability scores for **326 Dutch municipalities** and **3,638 four-digit postcode areas (PC4)**, built from **456,151 scored six-character postcodes (PC6)** using open data, including CBS and Leefbaarometer, combined with the CasaCanal scoring model.
 
 Made by [CasaCanal](https://casacanal.nl), an independent platform that helps people choose where to live in the Netherlands. Browse the data by city, neighbourhood and postcode at **[casacanal.nl/netherlands/best-places-to-live](https://casacanal.nl/netherlands/best-places-to-live)**.
 
@@ -73,6 +75,8 @@ CBS (PC6 statistics 2024, proximity to amenities, WOZ values), BAG 2026 (Kadaste
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may use, share and adapt the data, including commercially, as long as you credit CasaCanal with a link:
 
 > CasaCanal Dutch Neighbourhood Index 2026, https://casacanal.nl
+
+With DOI: CasaCanal (2026). *Dutch Neighbourhood Index 2026* (v2026.12) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25799082
 
 ## More detail
 

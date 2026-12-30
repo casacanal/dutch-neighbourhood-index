@@ -78,8 +78,12 @@ CBS (PC6 statistics 2024, proximity to amenities, WOZ values), BAG 2026 (Kadaste
 
 With DOI: CasaCanal (2026). *Dutch Neighbourhood Index 2026* (v2026.12) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25799082
 
+## Mirrors
+
+[Kaggle](https://www.kaggle.com/datasets/casacanal/dutch-neighbourhood-index-2026) · [Hugging Face](https://huggingface.co/datasets/Casacanal/dutch-neighbourhood-index) · [GitHub](https://github.com/casacanal/dutch-neighbourhood-index) · [Zenodo](https://doi.org/10.5281/zenodo.25799082)
+
 ## More detail
 
-Street-level (PC6) scores, lifestyle weighting, neighbourhood pages and an API are available at [casacanal.nl](https://casacanal.nl) and [casacanal.nl/business](https://casacanal.nl/business).
+Street-level (PC6) scores, lifestyle weighting and neighbourhood pages are at [casacanal.nl](https://casacanal.nl). Postcode-level data files for businesses: [casacanal.nl/data](https://casacanal.nl/data).
 
 Version: 2026-12 · Model V7.0

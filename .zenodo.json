@@ -1,0 +1,14 @@
+{
+  "title": "Dutch Neighbourhood Index 2026",
+  "upload_type": "dataset",
+  "description": "<p>Liveability scores for 326 Dutch municipalities and 3,638 four-digit postcode areas (PC4), aggregated from 456,151 scored six-character postcodes (PC6). Includes a Life Score, national percentile, a nuisance and safety component (Leefbaarometer 2024, not a crime rate), six dimension scores (education, transportation, green space, health care, social life, investment potential) and family and budget profiles per municipality. Built from open data, including CBS and Leefbaarometer, combined with the CasaCanal scoring model (V7.0).</p><p>Browse the data by city, neighbourhood and postcode at <a href=\"https://casacanal.nl/netherlands/best-places-to-live\">casacanal.nl</a>. Method: <a href=\"https://casacanal.nl/methodology\">casacanal.nl/methodology</a>.</p>",
+  "creators": [{"name": "CasaCanal"}],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["Netherlands", "liveability", "leefbaarheid", "municipalities", "postcode", "PC4", "neighbourhood", "open data"],
+  "related_identifiers": [
+    {"identifier": "https://casacanal.nl/open-data", "relation": "isDocumentedBy", "scheme": "url"},
+    {"identifier": "https://huggingface.co/datasets/Casacanal/dutch-neighbourhood-index", "relation": "isIdenticalTo", "scheme": "url"}
+  ],
+  "language": "eng"
+}

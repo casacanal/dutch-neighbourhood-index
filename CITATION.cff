@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Dutch Neighbourhood Index 2026"
+type: dataset
+authors:
+  - name: CasaCanal
+    website: "https://casacanal.nl"
+license: CC-BY-4.0
+url: "https://casacanal.nl/open-data"
+repository-code: "https://github.com/casacanal/dutch-neighbourhood-index"
+version: "2026.12"
+date-released: 2026-12-30
+keywords:
+  - Netherlands
+  - liveability
+  - postcode
+  - open data
